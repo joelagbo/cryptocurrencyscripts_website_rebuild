@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "import": "node scripts/import-wp.mjs",
-    "images": "node scripts/fetch-images.mjs"
+    "images": "node scripts/fetch-images.mjs",
+    "images:restore": "node scripts/restore-wayback-images.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

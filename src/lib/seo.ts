@@ -1,4 +1,4 @@
-import { getPosts, type Post } from "./content";
+import { getPosts, decodeEntities, type Post } from "./content";
 
 export const SITE_URL = "https://cryptocurrencyscripts.com";
 export const SITE_NAME = "CryptocurrencyScripts";
@@ -92,4 +92,32 @@ export function breadcrumbJsonLd(items: { name: string; href: string }[]) {
 
 export function postLastmodMap() {
   return new Map(getPosts().map((post) => [`${SITE_URL}/${post.slug}/`, post.modified || post.date]));
+}
+
+/**
+ * Builds FAQPage structured data from a visible FAQ in the article body.
+ * It looks for an H2 titled "Frequently Asked Questions", then reads each H3 question and the
+ * paragraphs under it as the answer. Returns undefined when the article has no such section,
+ * so the structured data always matches what readers can see.
+ */
+export function faqJsonLd(html: string) {
+  const start = html.search(/<h2[^>]*>\s*Frequently Asked Questions\s*<\/h2>/i);
+  if (start === -1) return undefined;
+  const section = html.slice(start).replace(/^<h2[^>]*>.*?<\/h2>/is, "");
+  const end = section.search(/<h2[\s>]/i);
+  const faq = end === -1 ? section : section.slice(0, end);
+  const parts = faq.split(/<h3[^>]*>/i).slice(1);
+  const items = parts
+    .map((part) => {
+      const [question, ...rest] = part.split(/<\/h3>/i);
+      return { question: decodeEntities(question), answer: decodeEntities(rest.join("</h3>")) };
+    })
+    .filter((item) => item.question && item.answer)
+    .map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    }));
+  if (items.length < 2) return undefined;
+  return { "@type": "FAQPage", mainEntity: items };
 }
