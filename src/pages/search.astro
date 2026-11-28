@@ -1,13 +1,10 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import PostCard from "../components/PostCard.astro";
+import CategoryChips from "../components/CategoryChips.astro";
 import { getPosts } from "../lib/content";
 
-const index = getPosts().map((p) => ({
-  slug: p.slug,
-  title: p.title.replace(/<[^>]+>/g, ""),
-  excerpt: p.excerptText,
-  date: p.date,
-}));
+const posts = getPosts();
 ---
 
 <Layout
@@ -17,31 +14,58 @@ const index = getPosts().map((p) => ({
 >
   <div class="wrap">
     <h1 class="page-title">Search</h1>
-    <input class="search-box" id="q" type="search" placeholder="Search articles" />
-    <div id="results"></div>
+    <form class="search-form" action="/search/" method="get" role="search" data-search-form>
+      <label class="visually-hidden" for="q">Search articles</label>
+      <input class="search-box" id="q" type="search" name="s" placeholder="Search articles" autocomplete="off" />
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <p class="result-count" id="result-count" aria-live="polite">Showing the latest articles.</p>
+    <div class="card-grid" id="results">
+      {posts.map((post, i) => (
+        <div class="search-item" hidden={i >= 12}>
+          <PostCard post={post} />
+        </div>
+      ))}
+    </div>
+    <div class="empty-state" id="no-results" hidden>
+      <h2>No articles match that search</h2>
+      <p>Try a shorter word, or browse by category instead.</p>
+      <CategoryChips active="__none" />
+    </div>
   </div>
 </Layout>
 
-<script define:vars={{ index }}>
-  const input = document.getElementById("q");
-  const results = document.getElementById("results");
+<script>
+  const input = document.getElementById("q") as HTMLInputElement;
+  const form = document.querySelector("[data-search-form]") as HTMLFormElement;
+  const count = document.getElementById("result-count")!;
+  const empty = document.getElementById("no-results")!;
+  const items = [...document.querySelectorAll<HTMLElement>(".search-item")];
   const params = new URLSearchParams(location.search);
   const initial = params.get("s") || params.get("q") || "";
 
-  function render(term) {
-    const q = term.trim().toLowerCase();
-    const hits = q
-      ? index.filter((p) => `${p.title} ${p.excerpt}`.toLowerCase().includes(q))
-      : index.slice(0, 12);
-    results.innerHTML = hits
-      .map(
-        (p) =>
-          `<article class="post-row" style="grid-template-columns:1fr"><div><h2><a href="/${p.slug}/">${p.title}</a></h2><p>${p.excerpt}</p></div></article>`
-      )
-      .join("") || "<p>No matching articles.</p>";
+  function render(term: string) {
+    const words = term.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    items.forEach((item, i) => {
+      const text = item.querySelector<HTMLElement>("[data-search]")?.dataset.search || "";
+      const hit = words.length ? words.every((w) => text.includes(w)) : i < 12;
+      item.hidden = !hit;
+      if (hit) shown++;
+    });
+    if (!words.length) count.textContent = "Showing the latest articles. Type above to search all of them.";
+    else count.textContent = `${shown} result${shown === 1 ? "" : "s"} for “${term.trim()}”`;
+    empty.hidden = !(words.length && shown === 0);
   }
 
   input.value = initial;
   render(initial);
   input.addEventListener("input", () => render(input.value));
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const url = new URL(location.href);
+    url.searchParams.set("s", input.value.trim());
+    history.replaceState(null, "", url);
+    render(input.value);
+  });
 </script>

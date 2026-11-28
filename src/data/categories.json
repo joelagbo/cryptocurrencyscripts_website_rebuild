@@ -2,13 +2,13 @@
   {
     "id": 186,
     "slug": "case-studies",
-    "name": "Case Studies",
+    "name": "Case studies",
     "count": 3
   },
   {
     "id": 16,
     "slug": "educational-contents",
-    "name": "Educational contents",
+    "name": "Education",
     "count": 41
   },
   {
@@ -20,19 +20,19 @@
   {
     "id": 107,
     "slug": "official-announcements",
-    "name": "OFFICIAL ANNOUNCEMENTS",
+    "name": "Announcements",
     "count": 2
   },
   {
     "id": 33,
     "slug": "opinion-corner",
-    "name": "Opinion corner",
+    "name": "Opinion",
     "count": 41
   },
   {
     "id": 17,
     "slug": "promotional-contents",
-    "name": "Promotional contents",
+    "name": "Promotions",
     "count": 9
   }
 ]

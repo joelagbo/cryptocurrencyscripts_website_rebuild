@@ -1,0 +1,15 @@
+---
+interface Props {
+  id?: string;
+  value?: string;
+  label?: string;
+}
+
+const { id = "site-search", value = "", label = "Search articles" } = Astro.props;
+---
+
+<form class="search-form" action="/search/" method="get" role="search">
+  <label class="visually-hidden" for={id}>{label}</label>
+  <input class="search-box" id={id} type="search" name="s" placeholder="Search articles" value={value} />
+  <button class="btn btn-primary" type="submit">Search</button>
+</form>

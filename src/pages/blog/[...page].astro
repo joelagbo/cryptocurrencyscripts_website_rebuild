@@ -1,7 +1,9 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Pagination from "../../components/Pagination.astro";
-import PostRow from "../../components/PostRow.astro";
+import PostCard from "../../components/PostCard.astro";
+import CategoryChips from "../../components/CategoryChips.astro";
+import SearchForm from "../../components/SearchForm.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { getPosts, POSTS_PER_PAGE } from "../../lib/content";
 import { breadcrumbJsonLd, pageUrl } from "../../lib/seo";
@@ -33,12 +35,14 @@ const next = page.url.next ? pageUrl(page.url.next) : undefined;
 >
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
-    <h1 class="page-title">Blog</h1>
-    <form action="/search/" method="get" role="search">
-      <label class="skip" for="blog-search">Search articles</label>
-      <input class="search-box" id="blog-search" type="search" name="s" placeholder="Search articles" />
-    </form>
-    {page.data.map((post) => <PostRow post={post} />)}
+    <div class="listing-head">
+      <h1 class="page-title">Blog</h1>
+      <SearchForm id="blog-search" />
+    </div>
+    <CategoryChips />
+    <div class="card-grid">
+      {page.data.map((post) => <PostCard post={post} />)}
+    </div>
     <Pagination current={page.currentPage} totalPages={page.lastPage} base="/blog/" />
   </div>
 </Layout>

@@ -1,10 +1,21 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import PostCard from "../components/PostCard.astro";
+import SearchForm from "../components/SearchForm.astro";
+import { getPosts } from "../lib/content";
+
+const latest = getPosts().slice(0, 3);
 ---
 
 <Layout title="Page not found - CryptocurrencyScripts" robots="noindex, follow">
-  <div class="wrap" style="padding:80px 0">
-    <h1 class="page-title">Page not found</h1>
-    <p>That page does not exist. Head back to the <a href="/">homepage</a> or <a href="/blog/">blog</a>.</p>
+  <div class="wrap not-found">
+    <p class="eyebrow eyebrow--top">Error 404</p>
+    <h1 class="page-title page-title--tight">Page not found</h1>
+    <p class="lead">That page does not exist. Head back to the <a class="inline-link" href="/">homepage</a> or <a class="inline-link" href="/blog/">blog</a>.</p>
+    <SearchForm id="nf-search" />
+    <h2 class="section-title">Latest articles</h2>
+    <div class="card-grid card-grid--3">
+      {latest.map((post) => <PostCard post={post} headingLevel="h3" />)}
+    </div>
   </div>
 </Layout>

@@ -1,41 +1,80 @@
 ---
+import { LOGO, CONTACT } from "../lib/site";
+
 const path = Astro.url.pathname;
+const isBlog = path.startsWith("/blog/") || path.startsWith("/category/") || path.startsWith("/tag/");
 ---
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="/">CryptocurrencyScripts</a>
+    <a class="brand" href="/">
+      <img class="brand-logo" src={LOGO} alt="CryptocurrencyScripts home" width="40" height="40" />
+      <span class="brand-name" aria-hidden="true">CryptocurrencyScripts</span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main" data-nav>
+      <a href="/" aria-current={path === "/" ? "page" : undefined}>Home</a>
+      <a href="/about-us/" aria-current={path.startsWith("/about-us/") ? "page" : undefined}>About</a>
+      <a href="/#service">Services</a>
+      <a href="/blog/" aria-current={isBlog ? "page" : undefined}>Blog</a>
+      <a href="/contact-us/" aria-current={path.startsWith("/contact-us/") ? "page" : undefined}>Contact Us</a>
+      <a class="btn btn-primary nav-newsletter" href={CONTACT.newsletter}>Newsletter</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href={CONTACT.newsletter}>Newsletter</a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <rect x="4" y="7.5" width="16" height="1.5"></rect>
-        <rect x="4" y="15" width="16" height="1.5"></rect>
+      <svg class="icon-open" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="4" y="7" width="16" height="2" rx="1"></rect>
+        <rect x="4" y="15" width="16" height="2" rx="1"></rect>
+      </svg>
+      <svg class="icon-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
       </svg>
     </button>
-    <nav class="nav" id="site-nav" data-nav>
-      <a href="/" aria-current={path === "/" ? "page" : undefined}><strong>Home</strong></a>
-      <a href="/#about"><strong>About</strong></a>
-      <a href="/#service"><strong>Services</strong></a>
-      <a href="/blog/" aria-current={path.startsWith("/blog/") ? "page" : undefined}><strong>Blog</strong></a>
-      <a href="/contact-us/" aria-current={path.startsWith("/contact-us/") ? "page" : undefined}><strong>Contact Us</strong></a>
-    </nav>
-    <a class="btn btn-lime header-cta" href="https://cryptocurrencyscripts.substack.com/">Newsletter</a>
   </div>
 </header>
 
 <script>
-  const toggle = document.querySelector("[data-menu-toggle]");
-  const nav = document.querySelector("[data-nav]");
+  const toggle = document.querySelector<HTMLButtonElement>("[data-menu-toggle]");
+  const nav = document.querySelector<HTMLElement>("[data-nav]");
+  const mobile = window.matchMedia("(max-width: 900px)");
 
-  function setOpen(open) {
+  function isOpen() {
+    return !!nav?.classList.contains("open");
+  }
+
+  function setOpen(open: boolean, restoreFocus = false) {
     nav?.classList.toggle("open", open);
     document.body.classList.toggle("nav-open", open);
     toggle?.setAttribute("aria-expanded", String(open));
     toggle?.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    if (open) nav?.querySelector<HTMLElement>("a")?.focus();
+    else if (restoreFocus) toggle?.focus();
   }
 
-  toggle?.addEventListener("click", () => setOpen(!nav?.classList.contains("open")));
+  toggle?.addEventListener("click", () => setOpen(!isOpen()));
   nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
+  mobile.addEventListener("change", () => setOpen(false));
+
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") setOpen(false);
+    if (!isOpen()) return;
+    if (event.key === "Escape") {
+      setOpen(false, true);
+      return;
+    }
+    // Keep keyboard focus inside the open menu (menu links + the close button).
+    if (event.key === "Tab" && nav && toggle) {
+      const items = [toggle, ...nav.querySelectorAll<HTMLElement>("a")];
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      } else if (!items.includes(document.activeElement as HTMLElement)) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
   });
 </script>

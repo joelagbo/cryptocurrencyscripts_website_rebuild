@@ -1,0 +1,35 @@
+---
+interface Props {
+  heading?: string;
+}
+
+const { heading = "Projects We Have Worked With" } = Astro.props;
+
+const logos = [
+  ["coingecko.png", "CoinGecko"],
+  ["movement.png", "Movement"],
+  ["coingape.png", "CoinGape"],
+  ["naoris.png", "Naoris"],
+  ["dexcheck.jpeg", "DexCheck"],
+  ["aigo.jpeg", "Aigo"],
+  ["dailyforex.jpeg", "DailyForex"],
+  ["nervos-1.png", "Nervos"],
+  ["tectum.jpeg", "Tectum"],
+  ["koi.png", "Koi"],
+  ["MEXC.jpg", "MEXC"],
+  ["verus.png", "Verus"],
+];
+---
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-head section-title">{heading}</h2>
+    <ul class="logos">
+      {logos.map(([file, name]) => (
+        <li class="logo-tile">
+          <img src={`/uploads/2025/11/${file}`} alt={name} loading="lazy" decoding="async" />
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
