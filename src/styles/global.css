@@ -504,6 +504,10 @@ p {
   gap: 36px;
 }
 
+.blog-tease-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .blog-tease img {
   width: 100%;
   aspect-ratio: 4 / 3;

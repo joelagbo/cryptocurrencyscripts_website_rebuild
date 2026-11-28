@@ -13,7 +13,7 @@ import {
   decodeEntities,
   plainTitle,
 } from "../lib/content";
-import { articleJsonLd, breadcrumbJsonLd, SITE_URL } from "../lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, SITE_URL } from "../lib/seo";
 
 export function getStaticPaths() {
   return getPosts()
@@ -32,6 +32,7 @@ const related = relatedPosts(post);
 const title = post.seoTitle || `${decodeEntities(post.title)} - CryptocurrencyScripts`;
 const description = post.seoDescription || decodeEntities(post.excerptText);
 const headline = plainTitle(post);
+const faq = faqJsonLd(post.content);
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Blog", href: "/blog/" },
@@ -47,7 +48,7 @@ const crumbs = [
   type="article"
   publishedTime={new Date(post.date).toISOString()}
   modifiedTime={new Date(post.modified || post.date).toISOString()}
-  jsonLd={[breadcrumbJsonLd(crumbs), articleJsonLd(post, headline, description)]}
+  jsonLd={[breadcrumbJsonLd(crumbs), articleJsonLd(post, headline, description), ...(faq ? [faq] : [])]}
 >
   <article class="wrap article">
     <Breadcrumbs items={crumbs} />

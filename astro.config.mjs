@@ -15,7 +15,9 @@ export default defineConfig({
     sitemap({
       filter(page) {
         const pathname = new URL(page).pathname;
-        if (pathname === "/search/" || pathname === "/contact/" || pathname === "/feed/" || pathname === "/sitemap.xml/" || pathname === "/admin/" || pathname === "/cms/") return false;
+        if (pathname === "/search/" || pathname === "/contact/" || pathname === "/admin/" || pathname === "/cms/") return false;
+        // Tag pages are thin (most have one post), so keep them out of the sitemap.
+        if (pathname.startsWith("/tag/")) return false;
         if (/^\/blog\/\d+\/$/.test(pathname)) return false;
         if (/^\/category\/.+\/\d+\/$/.test(pathname)) return false;
         return true;
@@ -37,9 +39,6 @@ export default defineConfig({
         } else if (pathname.startsWith("/category/")) {
           changefreq = "weekly";
           priority = 0.7;
-        } else if (pathname.startsWith("/tag/")) {
-          changefreq = "monthly";
-          priority = 0.4;
         } else if (pathname === "/about-us/" || pathname === "/contact-us/") {
           changefreq = "yearly";
           priority = 0.5;

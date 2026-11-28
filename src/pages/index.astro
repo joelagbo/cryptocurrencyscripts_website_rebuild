@@ -1,5 +1,11 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { getPosts, categoryById, formatDate, decodeEntities } from "../lib/content";
+
+// Latest three articles. Case studies are skipped because they already have their own section above.
+const latest = getPosts()
+  .filter((post) => !post.categories.some((id) => categoryById(id)?.slug === "case-studies"))
+  .slice(0, 3);
 
 const services = [
   {
@@ -247,26 +253,26 @@ const cases = [
     <div class="wrap">
       <h2 class="display section-head">Latest from our blog</h2>
       <p class="section-sub">Read the latest publications on our thought leadership blog.</p>
-      <div class="blog-tease">
-        <article>
-          <img class="rounded" src="/uploads/2025/11/image.jpg" alt="American President Donald Trump holding Bitcoin coins in both hands" />
-          <p class="lead" style="font-weight:600">Donald Trump is still a proper crypto president</p>
-          <hr class="hr" />
-          <div class="meta-row">
-            <a href="/donald-trump-is-still-a-proper-crypto-president/"><strong>Continue Reading</strong> ↗</a>
-            <span>14 Mar 2025</span>
-          </div>
-        </article>
-        <article>
-          <img class="rounded" src="/uploads/2025/11/image-1.jpg" alt="Gamblers betting on DogeCoin" />
-          <p class="lead" style="font-weight:600">When the markets return, memecoins will win again</p>
-          <hr class="hr" />
-          <div class="meta-row">
-            <a href="/when-the-market-returns-memecoins-will-win-again/"><strong>Continue Reading</strong> ↗</a>
-            <span>25 Mar 2025</span>
-          </div>
-        </article>
+      <div class="blog-tease blog-tease-3">
+        {latest.map((post) => (
+          <article>
+            <a href={`/${post.slug}/`}>
+              {post.featuredImage ? (
+                <img class="rounded" src={post.featuredImage} alt={decodeEntities(post.title)} loading="lazy" decoding="async" />
+              ) : (
+                <div class="rounded" style="aspect-ratio:4/3;background:var(--accent-5)"></div>
+              )}
+            </a>
+            <p class="lead" style="font-weight:600"><a href={`/${post.slug}/`}>{decodeEntities(post.title)}</a></p>
+            <hr class="hr" />
+            <div class="meta-row">
+              <a href={`/${post.slug}/`}><strong>Continue Reading</strong> ↗</a>
+              <time datetime={post.date}>{formatDate(post.date)}</time>
+            </div>
+          </article>
+        ))}
       </div>
+      <p style="margin-top:32px"><a class="btn btn-lime" href="/blog/">See all posts ↗</a></p>
     </div>
   </section>
 </Layout>

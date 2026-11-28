@@ -12,6 +12,8 @@ export function getStaticPaths() {
 const { slug } = Astro.params;
 const tag = getTags().find((t) => t.slug === slug)!;
 const posts = postsByTag(slug!);
+// Tags with fewer than 2 posts are thin pages: let Google follow the links but not index them.
+const thin = posts.length < 2;
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Blog", href: "/blog/" },
@@ -22,6 +24,7 @@ const crumbs = [
 <Layout
   title={`${tag.name} Archives - CryptocurrencyScripts`}
   description={`Articles tagged ${tag.name} on CryptocurrencyScripts.`}
+  robots={thin ? "noindex, follow" : undefined}
   jsonLd={[breadcrumbJsonLd(crumbs)]}
 >
   <div class="wrap">

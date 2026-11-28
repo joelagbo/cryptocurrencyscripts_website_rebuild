@@ -3,17 +3,17 @@
     "id": 890,
     "slug": "blog-stop-fake-admin-scams-crypto-communities",
     "date": "2026-11-27T14:24:00",
-    "modified": "2026-11-28T06:11:05",
+    "modified": "2026-11-28T07:30:00",
     "title": "How to Stop Fake Admin Scams in Crypto Communities: Replace \"DM Me\" with an Official Booking Link",
     "excerpt": "<p>Correspond's scheduling features simplify booking for businesses and individuals. Learn how to set up instant booking for your crypto business, collect payment for paid consultations, and safeguard your community from impersonation scams.</p>\n",
     "excerptText": "Correspond's scheduling features simplify booking for businesses and individuals. Learn how to set up instant booking for your crypto business, collect payment for paid consultations, and safeguard your community from impersonation scams.",
-    "content": "<p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Key Takeaways</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Impersonation is one of the fastest-growing crypto scams. Chainalysis estimates that impersonation scams grew more than 1,400% year over year in 2025.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Fake admins depend on private DMs. If your community's only route to a call with the team is \"DM me,\" you have trained members to trust the exact channel scammers use.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">A pinned, official booking link gives members one verifiable way to reach a real person, so any other route looks suspicious by default.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Correspond lets you share one booking link in your Discord or Telegram, collect payment through a checkout instead of a wallet address, and revoke or replace the link if it is misused. It does not replace your moderation tools.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><br></li></ol><p>Crypto scams reached a new scale in 2025. According to <a href=\"https://www.chainalysis.com/blog/crypto-scams-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Chainalysis's 2026 Crypto Crime Report</a>, an estimated $17 billion was stolen through crypto scams and fraud last year, and impersonation scams grew more than 1,400% year over year. The average scam payment also rose from $782 in 2024 to $2,764 in 2025.</p><p><br></p><p>Much of that impersonation happens where crypto communities live: Discord servers, Telegram groups, and X replies. A member asks a question in public, and within minutes a \"moderator\" with a copied avatar slides into their DMs with a link, a QR code, or a wallet address.</p><p>Most projects already warn members that the team will never DM first. That rule is essential, but it leaves a gap. What should a member do when they genuinely need to speak with someone? This guide explains how fake admin scams work, why \"DM me\" makes them worse, and how an official booking link closes the gap.</p><p><br></p><h1>What Is a Fake Admin Scam?</h1><p>A fake admin scam is a scheme in which a fraudster poses as a moderator, admin, founder, or support agent of a crypto community to trick members into handing over funds, credentials, or wallet access.</p><p>Think of it as a counterfeit help desk. The scammer does not need to hack your server. They only need to look like your team for long enough to start a private conversation.</p><p><br></p><p>The pattern is well documented. Security firm ChainPatrol's <a href=\"https://chainpatrol.com/learn/verify-real-discord-moderators-stop-fake-mod-dms\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">guide to fake moderator DMs</a> describes how impersonators copy a moderator's display name and avatar and then message members first. OKX's <a href=\"https://www.okx.com/en-eu/help/telegram-is-a-common-type-of-fraud-identify-official-channels-to-be-cautious\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Telegram scam prevention guide</a> lists impersonating official staff and creating fake official communities as common Telegram scams.</p><p><br></p><h1>How Fake Admin Scams Usually Work</h1><p>Most attacks follow the same four steps:</p><p>1. <strong>Recon</strong>: The scammer joins your server or group and notes the names, avatars, and roles of your real team.</p><p>2. <strong>Clone</strong>: They create an account that copies a team member's display name and profile picture, sometimes with a lookalike username that differs by a single character.</p><p>3. <strong>Contact</strong>: They message members who just asked for help in public, often with urgency: \"Your wallet was flagged,\" \"Claim your allocation now,\" or \"Book a support call here.\"</p><p>4. <strong>Extraction</strong>: The member is sent to a phishing site, asked for a seed phrase or 2FA code, asked to scan a QR code, or told to send crypto to \"verify\" a wallet or pay for a \"priority\" call.</p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Important:</strong><span style=\"background-color: rgb(238, 243, 250); color: black;\"> No legitimate admin, moderator, or support agent needs your seed phrase, private key, password, or 2FA code. Treat any request for them as a scam.</span></p><p><br></p><h1>Why \"DM Me\" Makes the Problem Worse</h1><p>Many founders, community managers, and KOLs still end their posts with \"DM me if you want to chat\" or \"DM for consultations.\" It feels friendly. In practice, it does three things that help scammers.</p><p><br></p><h3>1. It Makes DMs a Normal Way to Reach the Team</h3><p>If real team members sometimes start private conversations, members cannot use \"they messaged me first\" as a red flag. The one simple test stops working.</p><p><br></p><h3>2. It Hides the Real Conversation from Everyone Else</h3><p>Other members can answer and check a public question. A DM cannot. Once a conversation moves private, the scammer controls what the member sees.</p><p><br></p><h3>3. It Mixes Scheduling and Payment into Chat</h3><p>When a call is arranged in DMs, the time, the meeting link, and sometimes the payment details all arrive as chat messages. A scammer can copy every one of those messages. A \"send 50 USDT to this address to confirm your slot\" message from a fake admin looks exactly like one from a real admin.</p><p><br></p><p>Scammers also know the \"never DM first\" rule. Crypto University's <a href=\"https://cryptouniversity.network/guides/how-to-verify-crypto-support-agent\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">guide to verifying support agents</a> warns that impersonators sometimes put that very rule in their own display names. A rule alone is not enough. Members also need a real, checkable alternative.</p><p><br></p><h1>The Fix: One Official Booking Link</h1><p><br></p><p>An official booking link is a single scheduling page that your team controls and publishes in your verified channels. Anyone who needs a call with the team, whether for support, partnerships, press, or a paid consultation, uses that link. Nobody arranges calls in DMs.</p><p>This changes the rule members have to remember. Instead of \"be careful in DMs,\" it becomes:</p><p><br></p><p><strong>\"We never DM first. To speak with the team, use the booking link pinned in this channel. Any other link is fake.\"</strong></p><p><br></p><p>Here is why that works better.</p><p><br></p><h3>1. It Gives Members a Verifiable Route</h3><p>Members can compare a link with the one pinned in your announcements channel, on your website, and in your X bio. If the link a \"moderator\" sends does not match, it is fake. This is the same principle ChainPatrol recommends for exchanges in its <a href=\"https://chainpatrol.com/learn/what-to-pin-in-exchange-telegram-and-discord\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">template for pinned messages</a>: one official support link, so every other route is suspect.</p><p><br></p><h3>2. It Moves Scheduling Out of Chat</h3><p>With a booking page, the member picks a time and receives a confirmation email with the call details. Nobody has to trust a meeting link pasted into a DM.</p><p><br></p><h3>3. It Keeps Payment Away from Wallet Addresses</h3><p>If you charge for consultations, a booking page with a payment checkout means the guest pays through a known payment provider. Nobody posts a wallet address in chat, so a scammer cannot simply swap in their own.</p><p><br></p><h3>4. It Can Be Replaced Quickly</h3><p>If a scammer copies your link into a fake page or spams it, you can revoke the old link, create a new one, and update your pinned message.</p><p><br></p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Note:</strong><span style=\"background-color: rgb(238, 243, 250); color: black;\"> </span><em style=\"background-color: rgb(238, 243, 250); color: black;\">A booking link reduces risk; it does not eliminate it. Scammers can still build lookalike pages. Your pinned message, your website, and your verified profiles must all show the same link, and members should check it every time.</em></p><p><br></p><h1>How to Set Up an Official Booking Link for Your Community</h1><p>The steps below use Correspond, a scheduling app that supports Discord, Telegram, and X. You share your booking link in your channels; Correspond handles the times, confirmations, reminders, and payments.</p><p><br></p><h2>Step 1: Create a Business Profile</h2><p><img src=\"/uploads/2026/11/screenshot-1649-.png\"></p><p>Sign up or sign in to your <a href=\"https://getcorrespond.com\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Correspond</a> account with your phone number or email. One account holds both a Personal and a Business profile, and each has its own name, hours, call types, and booking link. Use the Business profile for your project or brand.</p><p><br></p><h2>Step 2: Set Your Hours and Call Types</h2><p><img src=\"/uploads/2026/11/screenshot-1651-.png\"></p><p>Choose when the team is available and create an <strong>Event type</strong> for each purpose, such as \"Partnership intro (30 minutes)\" or \"Community support (15 minutes).\" For Business call types, you can set a price.</p><p><br></p><p>Correspond's booking page shows open slots in the visitor's own time zone, which matters when your members are spread from America to Seoul.</p><p><br></p><h2>Step 3: Choose Where Calls Happen</h2><p><img src=\"/uploads/2026/11/screenshot-1652-.png\"></p><p>Correspond supports calls on WhatsApp, Instagram, TikTok, Google Meet, Microsoft Teams, Zoom, Webex, and Zoho Meeting. With Instant setup, which is on by default, Correspond creates a fresh meeting link when someone books and includes it in the confirmation email. Google Meet and Teams links come through your connected Google Calendar or Microsoft Outlook account.</p><p><br></p><h2>Step 4: Connect Your Calendar</h2><p><img src=\"/uploads/2026/11/screenshot-1653-.png\"></p><p>Connect Google Calendar or Outlook. Busy times block your slots, and new bookings are written back to your calendar with the call details.</p><p><br></p><h2>Step 5: Publish the Link in Every Official Place</h2><p>Pin the link in your Discord rules or support channel, in your Telegram group description and pinned message, on your website, and in your X bio. Use the same wording everywhere.</p><p><br></p><h2>Step 6: Revoke and Replace When Needed</h2><p><img src=\"/uploads/2026/11/screenshot-1654-.png\"></p><p>Correspond booking links can be reusable, one-time, or expiring, shared as a QR code, and revoked at any time. If your link is being abused, revoke it, create a new one, and announce the change in your official channels.</p><h1><br></h1><h1>A Pinned Message Template You Can Copy</h1><p>Adapt this for your Discord or Telegram:</p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Official contact policy</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Our admins are @name1, @name2, and @name3. Check every character of the username.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Our team will never DM you first and will never ask for your seed phrase, private key, password, or 2FA code.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">To book a call with the team, use only this link: [your Correspond booking link]. The same link appears on our website and X profile.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">We never ask for payment by wallet address. Paid sessions are paid through the checkout on our booking page.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">If anyone sends you a different link, report them in #report-scams.</span></li></ol><p><br></p><h1>Other Defenses to Combine with Your Booking Link</h1><p>A booking link works best as one layer in a wider security setup.</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Restrict DMs</strong>: Discord's <a href=\"https://discord.com/safety/protecting-users-from-scams-on-discord\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">scam protection guide</a> recommends that users consider restricting who can DM them, and that server owners audit permissions and keep official invite links updated and visible.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Publish a staff list</strong>: List admins by exact username in a read-only channel.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Answer support questions in public</strong>: The first reply a member sees should come from a real team member in an open channel.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Protect admin accounts</strong>: Require two-factor authentication for anyone with moderation permissions.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Create a scam-report channel</strong>: Make it easy for members to flag impersonators quickly.</li></ol><p><br></p><h1>What Correspond Does Not Do</h1><p>To be clear about the limits, Correspond is a scheduling and payments tool, not a moderation bot. It does not:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Integrate with Discord or Telegram as a bot, verify roles, or ban impersonators.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Accept crypto payments. Paid bookings are collected through Paystack, Flutterwave, or Stripe.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Offer wallet login or token gating.</li></ol><p>Its role is narrower and practical: it gives your community one official place to book time with the team.</p><p><br></p><h1>Final Thoughts</h1><p>Fake admin scams succeed because private chat feels personal and urgent. Every time a real team member says \"DM me,\" the line between real and fake gets blurrier.</p><p>An official booking link draws that line again. Members get a real way to reach your team, your team gets organized calls instead of scattered DMs, and anyone who offers a different route stands out as a fraud.</p><p><br></p><p><strong><a href=\"https://getcorrespond.com\" rel=\"noopener noreferrer\" target=\"_blank\">Create your official booking link</a> on Correspond and pin it in your community today.</strong></p><p><br></p><h1>Frequently Asked Questions</h1><p><br></p><h2>How do I know if a Discord or Telegram admin is fake?</h2><p>Check the exact username, not the display name, and compare it with the staff list pinned in the official channel. Be suspicious of anyone who messages you first, creates urgency, or asks for a seed phrase, password, 2FA code, or payment.</p><p><br></p><h2>Can a booking link stop all crypto scams?</h2><p>No. It removes one common opening, the \"DM me to book a call\" conversation, and gives members a verifiable alternative. You still need moderation, a published staff list, and member education.</p><p><br></p><h2>What should I do if someone impersonates my team?</h2><p>Report the account on the platform, warn your community in the announcements channel, and repeat where your official booking link is pinned. If a fake booking page is circulating, revoke and replace your link and update every official channel.</p><p><br></p><h2>Does Correspond integrate with Discord or Telegram?</h2><p>Correspond does not run as a Discord or Telegram bot. You share your booking link in your server or group. Separately, Correspond's paid group invites let hosts sell access to a WhatsApp, Telegram, or Discord group.</p><p><br></p><h2>Can people pay for calls with crypto on Correspond?</h2><p>No. Correspond collects payments for paid bookings through Paystack, Flutterwave, or Stripe.</p><p><br></p><h2>Will members see my phone number on the booking page?</h2><p>No. Correspond does not show the host's phone number on the public booking page.</p>",
+    "content": "<p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Key Takeaways</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Impersonation is one of the fastest-growing crypto scams. Chainalysis estimates that impersonation scams grew more than 1,400% year over year in 2025.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Fake admins depend on private DMs. If your community's only route to a call with the team is \"DM me,\" you have trained members to trust the exact channel scammers use.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">A pinned, official booking link gives members one verifiable way to reach a real person, so any other route looks suspicious by default.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Correspond lets you share one booking link in your Discord or Telegram, collect payment through a checkout instead of a wallet address, and revoke or replace the link if it is misused. It does not replace your moderation tools.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><br></li></ol><p>Crypto scams reached a new scale in 2025. According to <a href=\"https://www.chainalysis.com/blog/crypto-scams-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Chainalysis's 2026 Crypto Crime Report</a>, an estimated $17 billion was stolen through crypto scams and fraud last year, and impersonation scams grew more than 1,400% year over year. The average scam payment also rose from $782 in 2024 to $2,764 in 2025.</p><p><br></p><p>Much of that impersonation happens where crypto communities live: Discord servers, Telegram groups, and X replies. A member asks a question in public, and within minutes a \"moderator\" with a copied avatar slides into their DMs with a link, a QR code, or a wallet address.</p><p>Most projects already warn members that the team will never DM first. That rule is essential, but it leaves a gap. What should a member do when they genuinely need to speak with someone? This guide explains how fake admin scams work, why \"DM me\" makes them worse, and how an official booking link closes the gap.</p><p><br></p><h2>What Is a Fake Admin Scam?</h2><p>A fake admin scam is a scheme in which a fraudster poses as a moderator, admin, founder, or support agent of a crypto community to trick members into handing over funds, credentials, or wallet access.</p><p>Think of it as a counterfeit help desk. The scammer does not need to hack your server. They only need to look like your team for long enough to start a private conversation.</p><p><br></p><p>The pattern is well documented. Security firm ChainPatrol's <a href=\"https://chainpatrol.com/learn/verify-real-discord-moderators-stop-fake-mod-dms\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">guide to fake moderator DMs</a> describes how impersonators copy a moderator's display name and avatar and then message members first. OKX's <a href=\"https://www.okx.com/en-eu/help/telegram-is-a-common-type-of-fraud-identify-official-channels-to-be-cautious\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Telegram scam prevention guide</a> lists impersonating official staff and creating fake official communities as common Telegram scams.</p><p><br></p><h2>How Fake Admin Scams Usually Work</h2><p>Most attacks follow the same four steps:</p><p>1. <strong>Recon</strong>: The scammer joins your server or group and notes the names, avatars, and roles of your real team.</p><p>2. <strong>Clone</strong>: They create an account that copies a team member's display name and profile picture, sometimes with a lookalike username that differs by a single character.</p><p>3. <strong>Contact</strong>: They message members who just asked for help in public, often with urgency: \"Your wallet was flagged,\" \"Claim your allocation now,\" or \"Book a support call here.\"</p><p>4. <strong>Extraction</strong>: The member is sent to a phishing site, asked for a seed phrase or 2FA code, asked to scan a QR code, or told to send crypto to \"verify\" a wallet or pay for a \"priority\" call.</p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Important:</strong><span style=\"background-color: rgb(238, 243, 250); color: black;\"> No legitimate admin, moderator, or support agent needs your seed phrase, private key, password, or 2FA code. Treat any request for them as a scam.</span></p><p><br></p><h2>Why \"DM Me\" Makes the Problem Worse</h2><p>Many founders, community managers, and KOLs still end their posts with \"DM me if you want to chat\" or \"DM for consultations.\" It feels friendly. In practice, it does three things that help scammers.</p><p><br></p><h3>1. It Makes DMs a Normal Way to Reach the Team</h3><p>If real team members sometimes start private conversations, members cannot use \"they messaged me first\" as a red flag. The one simple test stops working.</p><p><br></p><h3>2. It Hides the Real Conversation from Everyone Else</h3><p>Other members can answer and check a public question. A DM cannot. Once a conversation moves private, the scammer controls what the member sees.</p><p><br></p><h3>3. It Mixes Scheduling and Payment into Chat</h3><p>When a call is arranged in DMs, the time, the meeting link, and sometimes the payment details all arrive as chat messages. A scammer can copy every one of those messages. A \"send 50 USDT to this address to confirm your slot\" message from a fake admin looks exactly like one from a real admin.</p><p><br></p><p>Scammers also know the \"never DM first\" rule. Crypto University's <a href=\"https://cryptouniversity.network/guides/how-to-verify-crypto-support-agent\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">guide to verifying support agents</a> warns that impersonators sometimes put that very rule in their own display names. A rule alone is not enough. Members also need a real, checkable alternative.</p><p><br></p><h2>The Fix: One Official Booking Link</h2><p><br></p><p>An official booking link is a single scheduling page that your team controls and publishes in your verified channels. Anyone who needs a call with the team, whether for support, partnerships, press, or a paid consultation, uses that link. Nobody arranges calls in DMs.</p><p>This changes the rule members have to remember. Instead of \"be careful in DMs,\" it becomes:</p><p><br></p><p><strong>\"We never DM first. To speak with the team, use the booking link pinned in this channel. Any other link is fake.\"</strong></p><p><br></p><p>Here is why that works better.</p><p><br></p><h3>1. It Gives Members a Verifiable Route</h3><p>Members can compare a link with the one pinned in your announcements channel, on your website, and in your X bio. If the link a \"moderator\" sends does not match, it is fake. This is the same principle ChainPatrol recommends for exchanges in its <a href=\"https://chainpatrol.com/learn/what-to-pin-in-exchange-telegram-and-discord\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">template for pinned messages</a>: one official support link, so every other route is suspect.</p><p><br></p><h3>2. It Moves Scheduling Out of Chat</h3><p>With a booking page, the member picks a time and receives a confirmation email with the call details. Nobody has to trust a meeting link pasted into a DM.</p><p><br></p><h3>3. It Keeps Payment Away from Wallet Addresses</h3><p>If you charge for consultations, a booking page with a payment checkout means the guest pays through a known payment provider. Nobody posts a wallet address in chat, so a scammer cannot simply swap in their own.</p><p><br></p><h3>4. It Can Be Replaced Quickly</h3><p>If a scammer copies your link into a fake page or spams it, you can revoke the old link, create a new one, and update your pinned message.</p><p><br></p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Note:</strong><span style=\"background-color: rgb(238, 243, 250); color: black;\"> </span><em style=\"background-color: rgb(238, 243, 250); color: black;\">A booking link reduces risk; it does not eliminate it. Scammers can still build lookalike pages. Your pinned message, your website, and your verified profiles must all show the same link, and members should check it every time.</em></p><p><br></p><h2>How to Set Up an Official Booking Link for Your Community</h2><p>The steps below use Correspond, a scheduling app that supports Discord, Telegram, and X. You share your booking link in your channels; Correspond handles the times, confirmations, reminders, and payments.</p><p><br></p><h3>Step 1: Create a Business Profile</h3><p><img src=\"/uploads/2026/11/screenshot-1649-.png\"></p><p>Sign up or sign in to your <a href=\"https://getcorrespond.com\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">Correspond</a> account with your phone number or email. One account holds both a Personal and a Business profile, and each has its own name, hours, call types, and booking link. Use the Business profile for your project or brand.</p><p><br></p><h3>Step 2: Set Your Hours and Call Types</h3><p><img src=\"/uploads/2026/11/screenshot-1651-.png\"></p><p>Choose when the team is available and create an <strong>Event type</strong> for each purpose, such as \"Partnership intro (30 minutes)\" or \"Community support (15 minutes).\" For Business call types, you can set a price.</p><p><br></p><p>Correspond's booking page shows open slots in the visitor's own time zone, which matters when your members are spread from America to Seoul.</p><p><br></p><h3>Step 3: Choose Where Calls Happen</h3><p><img src=\"/uploads/2026/11/screenshot-1652-.png\"></p><p>Correspond supports calls on WhatsApp, Instagram, TikTok, Google Meet, Microsoft Teams, Zoom, Webex, and Zoho Meeting. With Instant setup, which is on by default, Correspond creates a fresh meeting link when someone books and includes it in the confirmation email. Google Meet and Teams links come through your connected Google Calendar or Microsoft Outlook account.</p><p><br></p><h3>Step 4: Connect Your Calendar</h3><p><img src=\"/uploads/2026/11/screenshot-1653-.png\"></p><p>Connect Google Calendar or Outlook. Busy times block your slots, and new bookings are written back to your calendar with the call details.</p><p><br></p><h3>Step 5: Publish the Link in Every Official Place</h3><p>Pin the link in your Discord rules or support channel, in your Telegram group description and pinned message, on your website, and in your X bio. Use the same wording everywhere.</p><p><br></p><h3>Step 6: Revoke and Replace When Needed</h3><p><img src=\"/uploads/2026/11/screenshot-1654-.png\"></p><p>Correspond booking links can be reusable, one-time, or expiring, shared as a QR code, and revoked at any time. If your link is being abused, revoke it, create a new one, and announce the change in your official channels.</p><h2>A Pinned Message Template You Can Copy</h2><p>Adapt this for your Discord or Telegram:</p><p><strong style=\"background-color: rgb(238, 243, 250); color: black;\">Official contact policy</strong></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Our admins are @name1, @name2, and @name3. Check every character of the username.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">Our team will never DM you first and will never ask for your seed phrase, private key, password, or 2FA code.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">To book a call with the team, use only this link: [your Correspond booking link]. The same link appears on our website and X profile.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">We never ask for payment by wallet address. Paid sessions are paid through the checkout on our booking page.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"color: black;\">If anyone sends you a different link, report them in #report-scams.</span></li></ol><p><br></p><h2>Other Defenses to Combine with Your Booking Link</h2><p>A booking link works best as one layer in a wider security setup.</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Restrict DMs</strong>: Discord's <a href=\"https://discord.com/safety/protecting-users-from-scams-on-discord\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"color: rgb(31, 95, 191);\">scam protection guide</a> recommends that users consider restricting who can DM them, and that server owners audit permissions and keep official invite links updated and visible.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Publish a staff list</strong>: List admins by exact username in a read-only channel.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Answer support questions in public</strong>: The first reply a member sees should come from a real team member in an open channel.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Protect admin accounts</strong>: Require two-factor authentication for anyone with moderation permissions.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Create a scam-report channel</strong>: Make it easy for members to flag impersonators quickly.</li></ol><p><br></p><h2>What Correspond Does Not Do</h2><p>To be clear about the limits, Correspond is a scheduling and payments tool, not a moderation bot. It does not:</p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Integrate with Discord or Telegram as a bot, verify roles, or ban impersonators.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Accept crypto payments. Paid bookings are collected through Paystack, Flutterwave, or Stripe.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Offer wallet login or token gating.</li></ol><p>Its role is narrower and practical: it gives your community one official place to book time with the team.</p><p><br></p><h2>Final Thoughts</h2><p>Fake admin scams succeed because private chat feels personal and urgent. Every time a real team member says \"DM me,\" the line between real and fake gets blurrier.</p><p>An official booking link draws that line again. Members get a real way to reach your team, your team gets organized calls instead of scattered DMs, and anyone who offers a different route stands out as a fraud.</p><p><br></p><p><strong><a href=\"https://getcorrespond.com\" rel=\"noopener noreferrer\" target=\"_blank\">Create your official booking link</a> on Correspond and pin it in your community today.</strong></p><p><br></p><h2>Frequently Asked Questions</h2><p><br></p><h3>How do I know if a Discord or Telegram admin is fake?</h3><p>Check the exact username, not the display name, and compare it with the staff list pinned in the official channel. Be suspicious of anyone who messages you first, creates urgency, or asks for a seed phrase, password, 2FA code, or payment.</p><p><br></p><h3>Can a booking link stop all crypto scams?</h3><p>No. It removes one common opening, the \"DM me to book a call\" conversation, and gives members a verifiable alternative. You still need moderation, a published staff list, and member education.</p><p><br></p><h3>What should I do if someone impersonates my team?</h3><p>Report the account on the platform, warn your community in the announcements channel, and repeat where your official booking link is pinned. If a fake booking page is circulating, revoke and replace your link and update every official channel.</p><p><br></p><h3>Does Correspond integrate with Discord or Telegram?</h3><p>Correspond does not run as a Discord or Telegram bot. You share your booking link in your server or group. Separately, Correspond's paid group invites let hosts sell access to a WhatsApp, Telegram, or Discord group.</p><p><br></p><h3>Can people pay for calls with crypto on Correspond?</h3><p>No. Correspond collects payments for paid bookings through Paystack, Flutterwave, or Stripe.</p><p><br></p><h3>Will members see my phone number on the booking page?</h3><p>No. Correspond does not show the host's phone number on the public booking page.</p>",
     "categories": [
       17
     ],
     "tags": [],
     "featuredImage": "/uploads/2026/11/crypto_01_fake_admin_scams_official_booking_link.jpg",
-    "seoTitle": "How to Stop Fake Admin Scams in Crypto Communities: Replace \"DM Me\" with an Official Booking Link",
+    "seoTitle": "How to Stop Fake Admin Scams in Crypto Communities",
     "seoDescription": "Fake admins thrive on \"DM me for help.\" Learn how crypto communities on Discord and Telegram can cut impersonation risk with one pinned, official booking link.",
     "readingTime": "10 minutes"
   },
@@ -30,8 +30,8 @@
       16
     ],
     "tags": [
-      64,
-      177,
+      36,
+      19,
       109,
       110,
       191,
@@ -75,7 +75,7 @@
       186
     ],
     "tags": [
-      177,
+      19,
       188,
       190
     ],
@@ -180,7 +180,6 @@
       20,
       127,
       128,
-      174,
       178
     ],
     "featuredImage": "/uploads/2024/10/Screenshot-2862.png",
@@ -203,10 +202,9 @@
     "tags": [
       176,
       36,
-      177,
+      19,
       23,
       128,
-      174,
       175
     ],
     "featuredImage": "/uploads/2024/10/thumbnail.png",
@@ -253,7 +251,7 @@
     "tags": [
       21,
       36,
-      170,
+      138,
       19,
       43
     ],
@@ -303,7 +301,7 @@
       21,
       36,
       19,
-      169
+      167
     ],
     "featuredImage": "/uploads/2024/04/nervos-network.jpg",
     "seoTitle": "Nervos CKB leads the Bitcoin renaissance with its Bitcoin Layer-2 technology - CryptocurrencyScripts",
@@ -324,7 +322,6 @@
     ],
     "tags": [
       21,
-      166,
       165,
       36,
       19,
@@ -507,8 +504,7 @@
       50,
       23,
       32,
-      43,
-      47
+      43
     ],
     "featuredImage": "/uploads/2023/12/2023-report.png",
     "seoTitle": "How crypto fared in 2023 - CryptocurrencyScripts",
@@ -535,7 +531,7 @@
       49,
       50,
       32,
-      47
+      43
     ],
     "featuredImage": "/uploads/2023/12/2023-report.png",
     "seoTitle": "The 2023 scripts - CryptocurrencyScripts Annual Report - CryptocurrencyScripts",
@@ -560,8 +556,7 @@
       19,
       23,
       32,
-      43,
-      47
+      43
     ],
     "featuredImage": "/uploads/2023/07/snack-talk-2.jpg",
     "seoTitle": "Snack Talk - The Cheesecake - CryptocurrencyScripts",
@@ -612,7 +607,7 @@
       19,
       20,
       158,
-      162
+      159
     ],
     "featuredImage": "/uploads/2023/10/640-x-640-logo.png",
     "seoTitle": "DexCheck is solving a billion-dollar problem. - CryptocurrencyScripts",
@@ -639,8 +634,7 @@
       50,
       158,
       23,
-      43,
-      47
+      43
     ],
     "featuredImage": "/uploads/2023/10/640-x-640-logo.png",
     "seoTitle": "Exploring DexCheck token ($DCK) Utility - CryptocurrencyScripts",
@@ -711,7 +705,7 @@
       50,
       158
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/growth-3078544_640.png",
+    "featuredImage": "",
     "seoTitle": "Bitcoin at $34,000; this Mid-cap token is set for a 300% gain - CryptocurrencyScripts",
     "seoDescription": "With Bitcoin reaching new highs, this altcoin is likely to grow to 300%. Discover our exclusive pick.",
     "readingTime": "8 minutes"
@@ -729,14 +723,14 @@
       16
     ],
     "tags": [
-      160,
+      129,
       49,
       50,
       158,
-      47,
+      43,
       159
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/10/Screenshot-1414.png",
+    "featuredImage": "",
     "seoTitle": "Transform your crypto investment with DexCheck’s Telegram Bots. - CryptocurrencyScripts",
     "seoDescription": "DexCheck features a handful of Telegram bots that assist cryptocurrency investors in their regular trades and asset management. Here's a guide on these bots.",
     "readingTime": "14 minutes"
@@ -785,8 +779,7 @@
       50,
       158,
       23,
-      43,
-      47
+      43
     ],
     "featuredImage": "/uploads/2023/10/640-x-640-logo.png",
     "seoTitle": "I’m buying into DexCheck (DCK); Here’s why you should consider doing the same. - CryptocurrencyScripts",
@@ -837,7 +830,7 @@
       19,
       20
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/09/hacker-g15ffb7ac4_640.jpg",
+    "featuredImage": "",
     "seoTitle": "Satoshi Nakamoto: Who is he? - CryptocurrencyScripts",
     "seoDescription": "Satoshi Nakamoto continues to lurk in obscurity, the bitcoin creator's identity is still unknown, but what do we know about Satoshi Nakamoto so far?",
     "readingTime": "3 minutes"
@@ -884,10 +877,9 @@
       36,
       19,
       23,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/07/nft-g25cccde3d_1920.png",
+    "featuredImage": "",
     "seoTitle": "NFT arbitrage: How will it work? - CryptocurrencyScripts",
     "seoDescription": "NFTs are already very important crypto assets. AN NFT arbitrage system could help in improving the liquidity structure in the sector.",
     "readingTime": "3 minutes"
@@ -908,10 +900,9 @@
       21,
       36,
       151,
-      153,
       19
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/07/Blog_Post_BRC-20.png",
+    "featuredImage": "",
     "seoTitle": "BRC-20 tokens: Memecoins on the Bitcoin Blockchain. - CryptocurrencyScripts",
     "seoDescription": "Brc-20 tokens are growing in count and value. What utilities do they offer as proof of their relevance? Another set of memecoins?",
     "readingTime": "3 minutes"
@@ -936,7 +927,7 @@
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/https://images.hive.blog/0x0/https://files.peakd.com/file/peakd-hive/joelagbo/23tHdXs8SdbWTU2kPnoZ1HZE6MhcNo9qB8ByvHKVebyEZb75iMLY5EdsCdoZWRJ1QMb8u.png",
+    "featuredImage": "/uploads/2023/06/what-is-cyclic-arbitrage-lead.png",
     "seoTitle": "What is cyclic arbitrage? - CryptocurrencyScripts",
     "seoDescription": "Cyclic arbitrage systems repeatedly trades price variations across several exchanges to generate profits.",
     "readingTime": "3 minutes"
@@ -962,7 +953,7 @@
       23,
       32
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/06/mockup-gbf2d05765_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Are cryptocurrency ETFs enough to start a Bullrun? - CryptocurrencyScripts",
     "seoDescription": "ETFs from reputable financial organizations has seen the price of Bitcoin and Ethereum soar. Are cryptocurrency EFTs enough to run the market?",
     "readingTime": "3 minutes"
@@ -1009,10 +1000,10 @@
       145,
       144,
       143,
-      141,
+      41,
       139
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/04/Crypto-airdrops.png",
+    "featuredImage": "",
     "seoTitle": "The Ultimate Guide to Prospective zkSync Opensea, Layer Zero, SUI network, Starknet, and Scroll airdrops - CryptocurrencyScripts",
     "seoDescription": "New cryptocurrency projects are rewarding their early adopters with lucrative airdrops. With many of these in view, here’s how you can earn good rewards.",
     "readingTime": "3 minutes"
@@ -1037,7 +1028,7 @@
       23,
       137
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/03/arbitrum-layer-2-nitro-upgrade-goes-live-ahead-of-ethereum-merge-900x478-1.jpg",
+    "featuredImage": "",
     "seoTitle": "I sold off My Arbitrum (ARB) tokens; here’s why - CryptocurrencyScripts",
     "seoDescription": "The arbitrum airdrop has just dropped. Get a glimpse of how crypto investors feel about it and how the beneficiaries are using their new tokens.",
     "readingTime": "4 minutes"
@@ -1061,7 +1052,7 @@
       23,
       133
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/bitcoin-gbd34156c6_640.jpg",
+    "featuredImage": "",
     "seoTitle": "How close are we to a ‘fiat-less’ world? - CryptocurrencyScripts",
     "seoDescription": "Numerous articles tip bitcoin and cryptocurrencies over fiat currencies and a couple more insinuating the inferiority of traditional hard currencies and suggesting these currencies might become obsolete and deprecated in the near future.",
     "readingTime": "5 minutes"
@@ -1085,7 +1076,7 @@
       20,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Popular-Rapper-Soulja-Boy-Aims-Sights-on-Bitcoin-After-Making-Millions-off-Crypto-Currency.jpg",
+    "featuredImage": "",
     "seoTitle": "Celebrities in crypto; good or bad? - CryptocurrencyScripts",
     "seoDescription": "Many Celebrities in crypto attempt to leverage their already made fame to gain fortune in the crypto space. Is this good or bad for the sector?",
     "readingTime": "5 minutes"
@@ -1106,10 +1097,9 @@
       36,
       19,
       58,
-      132,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/03/daos.jpeg",
+    "featuredImage": "",
     "seoTitle": "2021–2022: The fall of cryptocurrency ‘DAO’ - CryptocurrencyScripts",
     "seoDescription": "DAO promote general participation and optimize the efficiency of communal decisions. To achieve this, members are required to partake in voting p.",
     "readingTime": "4 minutes"
@@ -1133,7 +1123,7 @@
       131,
       130
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/03/hand-gcb9c75c7f_1280.jpg",
+    "featuredImage": "",
     "seoTitle": "Has the Artificial Intelligence wave really begun? - CryptocurrencyScripts",
     "seoDescription": "A high-level info-bot was all it took to remind the whole world that artificial intelligence is the next level of technological evolution.",
     "readingTime": "4 minutes"
@@ -1153,7 +1143,7 @@
     "tags": [
       36
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/De-VS-Centra.jpg",
+    "featuredImage": "",
     "seoTitle": "Web 3.0 : A deep dive into the most interesting generation of the internet. - CryptocurrencyScripts",
     "seoDescription": "Web 3.0 technologies create multiple points of entry to platforms and as well, multiple control units.",
     "readingTime": "9 minutes"
@@ -1178,7 +1168,7 @@
       127,
       128
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/Baby-Dogecoin-Price-Chart-Prediction.jpg",
+    "featuredImage": "",
     "seoTitle": "Meme and ‘Baby’ tokens showcase the power of hype marketing in cryptocurrency. - CryptocurrencyScripts",
     "seoDescription": "Hype marketing has played out well for several cryptocurrency projects. Well-planned shills by a group of people could create thrills and lure investors",
     "readingTime": "4 minutes"
@@ -1201,7 +1191,7 @@
       124,
       122
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/e-naira-1-1.jpg",
+    "featuredImage": "",
     "seoTitle": "How useful is Nigeria’s E-naira? - CryptocurrencyScripts",
     "seoDescription": "E-naira wallet is accessible to anyone who owns a smartphone anywhere in the world, holders will be able to send and receive Nigerian currency.",
     "readingTime": "5 minutes"
@@ -1225,7 +1215,7 @@
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/Decentralized-vs-Centralized-Exchanges_-A-Quick-Overview-1.png",
+    "featuredImage": "",
     "seoTitle": "Automated Market Maker Vs CEXes: The trading revolution! - CryptocurrencyScripts",
     "seoDescription": "Automated Market Maker, the protocol powering trading on decentralized exchanges is the main technology poised to put centralized exchanges to rest.",
     "readingTime": "4 minutes"
@@ -1246,7 +1236,7 @@
       50,
       120
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/Liquidity-pool-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Liquidity pool: What is it? - CryptocurrencyScripts",
     "seoDescription": "A Liquidity pool is a collection of tokens locked in a smart contract which allows the borderless exchange of tokens in the pool.",
     "readingTime": "4 minutes"
@@ -1270,7 +1260,7 @@
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/crypto-market-crash.jpg",
+    "featuredImage": "",
     "seoTitle": "Chasing ‘hot shots’ is less likely to make you rich! - CryptocurrencyScripts",
     "seoDescription": "It’s human nature to chase trends and in crypto investing this plays out more. Investors rush hot shots with hopes of reaping from the gains.",
     "readingTime": "3 minutes"
@@ -1294,10 +1284,9 @@
       23,
       115,
       116,
-      117,
       119
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/gamefi-earn-crypto-while-playing-1024x634-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Will GameFi do better without Play-to-earn? - CryptocurrencyScripts",
     "seoDescription": "Despite the enormous number of daily users, players on GameFi platform hardly complain about technological shortcomings if the earnings are good. Most people would do the same",
     "readingTime": "4 minutes"
@@ -1322,7 +1311,7 @@
       113,
       112
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/02/E_vzTUSWQAcRMLW.jpg",
+    "featuredImage": "",
     "seoTitle": "United Fruit Company? El Salvador’s bitcoin bill might be more than just a financial move. - CryptocurrencyScripts",
     "seoDescription": "El Salvador’s bitcoin project would worry anyone who genuinely cares about the nation. Like a double-edged sword, adding bitcoin to the nation’s reserves could swing the nation towards any angle.",
     "readingTime": "5 minutes"
@@ -1344,7 +1333,7 @@
       36,
       19
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/bitcoin-3089728_1280.jpg",
+    "featuredImage": "",
     "seoTitle": "Can bitcoin fix the Global economy? - CryptocurrencyScripts",
     "seoDescription": "Bitcoin has made a bold statement. This statement is largely price-wise, apart from this it hasn’t progressed so much in technology and adjusting to fit the reputation of a better alternative to the global financial system and even a store of value.",
     "readingTime": "6 minutes"
@@ -1369,7 +1358,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/image-3375235_1280.png",
+    "featuredImage": "",
     "seoTitle": "Why you should consider investing in decentralized solution(s). - CryptocurrencyScripts",
     "seoDescription": "Yet to make your mind about crypto and blockchain? There are a few reasons why you should consider diving in. We discussed them",
     "readingTime": "7 minutes"
@@ -1418,7 +1407,7 @@
       49,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/stoplimit-chart.png",
+    "featuredImage": "",
     "seoTitle": "Arbitrage Trading: Exploiting price variations. - CryptocurrencyScripts",
     "seoDescription": "Arbitrage trading is a notably risky venture, just like any other trading activity. These risks normally arise due to the fast-changing prices and practices of exchanges.",
     "readingTime": "4 minutes"
@@ -1441,7 +1430,7 @@
       23,
       110
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/ieo.png",
+    "featuredImage": "",
     "seoTitle": "ICO vs IEO: Pros and cons, and Why exchanges would want to list new projects. - CryptocurrencyScripts",
     "seoDescription": "For cryptocurrency projects; Public Initial Coin Offerings (ICO) and Initial Exchange Offerings (IEO) present fundraising opportunities.",
     "readingTime": "6 minutes"
@@ -1488,7 +1477,7 @@
       23,
       108
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/image-3375235_1280.png",
+    "featuredImage": "",
     "seoTitle": "‘Tokenomics’ in cryptocurrency: A crash course - CryptocurrencyScripts",
     "seoDescription": "Tokenomics in plain terms is Token economics. It's the science of token valuation, it encompasses every financial aspect of a token attached to a project and every effort of the project which affects the value of the token.",
     "readingTime": "7 minutes"
@@ -1537,10 +1526,9 @@
       49,
       50,
       23,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/image-3375235_1280.png",
+    "featuredImage": "",
     "seoTitle": "Cryptocurrency mass adoption: One big lie? - CryptocurrencyScripts",
     "seoDescription": "Cryptocurrency is reaching out to people, and speculators. Investors are more dedicated participants. A majority of people putting their money on cryptocurrencies are speculators who envision short-term gains and are keen to leverage the enrichment possibilities of the most volatile assets ever.",
     "readingTime": "5 minutes"
@@ -1563,7 +1551,7 @@
       19,
       20
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-gbd34156c6_640.jpg",
+    "featuredImage": "",
     "seoTitle": "The bitcoin revolution starts with you. - CryptocurrencyScripts",
     "seoDescription": "Investing in bitcoin and other cryptocurrencies only wouldn’t make them relevant outside the investment sphere. The deep interest and extra involvement propel this concept beyond the idea of making money and getting ‘rich’.",
     "readingTime": "4 minutes"
@@ -1611,7 +1599,7 @@
       94,
       95
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/devvio-sharding-100785379-large.jpg",
+    "featuredImage": "",
     "seoTitle": "Sharding: Perfect answer to scalability? - CryptocurrencyScripts",
     "seoDescription": "The idea of sharding is to make a blockchain more efficient by partitioning it into lighter units. These ‘pieces’ of blockchains are known as ‘Shards’.",
     "readingTime": "4 minutes"
@@ -1633,7 +1621,7 @@
       19,
       93
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/give-it-back_o_1482203.jpg",
+    "featuredImage": "",
     "seoTitle": "Here’s how you can get back your spent cryptocurrencies! - CryptocurrencyScripts",
     "seoDescription": "Double spending is the possibility to interrupt the normal flow of information on the blockchain to enable a user to regain previously spent cryptocurrencies.",
     "readingTime": "4 minutes"
@@ -1656,10 +1644,9 @@
       19,
       71,
       43,
-      47,
       72
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/vr-g1fc73f562_1920-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Is Metaverse the End game? - CryptocurrencyScripts",
     "seoDescription": "From the crypto point of view, it looks like just another bubble but, it is a serious topic for big tech companies. The Metaverse is an important discourse.",
     "readingTime": "5 minutes"
@@ -1682,7 +1669,7 @@
       19,
       91
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/614609ada060c800184bd676.jpg",
+    "featuredImage": "",
     "seoTitle": "Satoshi’s Vision: how far have we really gone? - CryptocurrencyScripts",
     "seoDescription": "Satoshi's vision is a sovereign economy, ruled by the people and designs to work without any central control. It's hard to say if the rest of space agrees.",
     "readingTime": "4 minutes"
@@ -1708,7 +1695,7 @@
       23,
       77
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-4011305_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Tragedy of the third coin: How far is the top? - CryptocurrencyScripts",
     "seoDescription": "Tragedy of the third coin is the perils of the cryptocurrency projects struggling to displace the most elite assets.",
     "readingTime": "5 minutes"
@@ -1728,10 +1715,9 @@
     "tags": [
       36,
       23,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/1652812944-16454960.jpg",
+    "featuredImage": "",
     "seoTitle": "Non-fungible token: The Turnoffs. - CryptocurrencyScripts",
     "seoDescription": "Non-fungible token (NFT) technology is brilliant. Many potentials in this space, but a few things easily put you off.",
     "readingTime": "5 minutes"
@@ -1754,7 +1740,7 @@
       19,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-4011305_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Taproot and Serenity: How the big players are getting better. - CryptocurrencyScripts",
     "seoDescription": "Taproot and serenity are the most recent updates to the bitcoin and Ethereum blockchain respectively. Both showcase the top project's strive to get even better.",
     "readingTime": "5 minutes"
@@ -1779,7 +1765,7 @@
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/crypto-market-crash.jpg",
+    "featuredImage": "",
     "seoTitle": "Death to 2022: A rekt man’s diary - CryptocurrencyScripts",
     "seoDescription": "The bear market hits hard with deep price drops across all boards. The time, it is accompanied by some very unfortunate news. From our diary we write!",
     "readingTime": "5 minutes"
@@ -1802,7 +1788,7 @@
       88,
       87
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/How-Much-Does-It-Cost-to-Develop-A-Blockchain-Wallet-App.jpg",
+    "featuredImage": "",
     "seoTitle": "Securing your personal wallet(s) in a wild environment. - CryptocurrencyScripts",
     "seoDescription": "wallet security is an important discussion for cryptocurrency investors. Keeping your assets safe from foul-players is one of the most important thing to do.",
     "readingTime": "6 minutes"
@@ -1826,7 +1812,7 @@
       19,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/https___specials-images.forbesimg.com_imageserve_5edd020703ca62000785e4bd_Graphic-showing-icons-of-a-bank-and-central-bank-digital-currency-cb-1.jpg",
+    "featuredImage": "",
     "seoTitle": "CBDCs appeal more to governments than proper cryptocurrencies. - CryptocurrencyScripts",
     "seoDescription": "CBDCs are backed by a central national bank but runs on a blockchain. It shares some similarity with stablecoins.",
     "readingTime": "4 minutes"
@@ -1850,7 +1836,7 @@
       19,
       85
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/tim-cook-bitcoin-logo-feature.webp",
+    "featuredImage": "",
     "seoTitle": "Tim Cook owns “some bitcoins”; should you? - CryptocurrencyScripts",
     "seoDescription": "Some recent statement shows that the Apple CEO has invested in bitcoin. This is significant for the technology and market. Should your follow the bandwagon?",
     "readingTime": "4 minutes"
@@ -1874,7 +1860,7 @@
       19,
       83
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2023/01/Bitcoin-Taproot-e.webp",
+    "featuredImage": "",
     "seoTitle": "Bitcoin is stronger with its ‘Taproot’ - CryptocurrencyScripts",
     "seoDescription": "The bitcoin taproot upgrade is the most significant update to the bitcoin core code since its first release. It features some incredible additions.",
     "readingTime": "4 minutes"
@@ -1897,9 +1883,9 @@
       19,
       20,
       23,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/scripts.png",
+    "featuredImage": "",
     "seoTitle": "The 2022 Scripts: CryptocurrencyScripts Annual report! - CryptocurrencyScripts",
     "seoDescription": "we journeyed through a spectacular year, many developments along the line. Here's we bring you the detailed cryptocurrencyscripts annual report",
     "readingTime": "5 minutes"
@@ -1923,7 +1909,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-4011305_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Just like bitcoin, Ethereum is not an Altcoin. - CryptocurrencyScripts",
     "seoDescription": "Bitcoin and Ethereum are the two biggest cryptocurrencies by market capitalization and user count. In the league of their own.",
     "readingTime": "4 minutes"
@@ -1948,7 +1934,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/growth-3078544_640.png",
+    "featuredImage": "",
     "seoTitle": "Greed will catalyze the next bull run - CryptocurrencyScripts",
     "seoDescription": "The bull run comes with incredible profits. The market booms, the gains are made. It is always inspired by a few factors...",
     "readingTime": "4 minutes"
@@ -1967,12 +1953,12 @@
     ],
     "tags": [
       36,
-      80,
+      23,
       79,
       78,
       81
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/cdb217f8e97fc1dbee3bf330b8928604.png",
+    "featuredImage": "",
     "seoTitle": "Polygon’s ZKEVM promises scalability and compatibility with Ethereum blockchain. - CryptocurrencyScripts",
     "seoDescription": "Polygon’s ZKEVM will bring more efficiency to applications built on the Ethereum by leveraging the network and offering glit-edge technologies.",
     "readingTime": "3 minutes"
@@ -1985,7 +1971,7 @@
     "title": "The Saga: Solana is building a blockchain-based smartphone.",
     "excerpt": "<p>Saga is Solana&#8217;s flagship blockchain-powered smartphone. The developments continue as release draw closer. What does the Saga offer?</p>\n",
     "excerptText": "Saga is Solana&#8217;s flagship blockchain-powered smartphone. The developments continue as release draw closer. What does the Saga offer?",
-    "content": "\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"512\" src=\"https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Saga-Black.png\" alt=\"solana smartphone\" class=\"wp-image-285\" /></figure>\n\n\n\n<p>A blockchain-powered smartphone is a popular topic, despite not being in relevant existence. A topic of widespread discussions and rumors over the years. Building the core functionalities of a smart device on the blockchain is expected to add a layer of privacy, security, anonymity, and overall improved performance. Relative to contemporary gadgets; a device built around the blockchain should have more flexible support for the decentralized web, seamless value exchange facilities, and other provisions of blockchain technology. While many blockchain enthusiasts will be expecting top-level immutability in a blockchain-focused smartphone; everything about a blockchain phone has been mere speculation…a Saga.</p>\n\n\n\n<p>Looks like we are close to the end of a long-running Saga.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*qDFMphxuVzAjlhUv.png\" alt=\"\"/></figure>\n\n\n\n<p>Privacy-focused tech company — Osom, has announced that it would be partnering with a popular blockchain project —<a href=\"https://www.coingecko.com/en/coins/solana\"> Solana </a>to produce Solana Saga; a blockchain-focused smartphone built on the Solana blockchain. Solana Saga is an improvement from Osom’s OV1 which was expected to be released later this year. As part of the partnership; Solana Saga will be released with core functionalities built on the Solana blockchain.</p>\n\n\n\n<p>When not switched off by the validators; Solana is a super-fast blockchain featuring support for smart contracts and decentralized applications. Dubbed ‘Ethereum killer’ (a name it shares with tons of other similar projects), Solana presents faster and cheaper transactions relative to the Ethereum blockchain. Thanks to an overall improved throughput; Solana boasts a rich ecosystem with a handful of reputable projects, mostly NFT and DeFi projects.</p>\n\n\n\n<p>Working on the Solana Saga, the blockchain project will be looking to team up with the Osom team and integrate Solana blockchain into the core functionalities of the device. Efficient support for Web3 applications will surely be the main feature of the Solana Saga. Osom is already hands-on with privacy as a feature, they will be looking to develop blockchain-level privacy with the Solana team.</p>\n\n\n\n<p>Solana Saga will run on Android OS and flaunt some impressive memory and processor features. 512GB storage memory and 12GB RAM; Solana Saga fits into the everyday smartphone user’s memory capacity cravings. A big 6.6-inch screen and a 50MP rear camera quality. Saga will come with some pretty attractive features and bodywork as well. It is expected to be rolled out in 2023 with pre-orders underway already.</p>\n\n\n\n<p>Well, my opinion probably doesn’t even matter; Just like the Solana coin, Solana Saga will be surely swooped by a sea of buyers. Part of the perks includes an NFT, I’d expect an NFT sort of craving for the new Solana phone. With Sam and his co ‘researchers’ from the Alameda group putting their weight behind any Solana project, there’s surely enough purchasing power on the way.</p>\n\n\n\n<p>A mobile phone project for a blockchain that “is still in its beta-testing phase” is an audacious move…unarguably. A dollar for every time Solana blockchain goes off would make anyone rich; pun intended. Solana’s instability and regular outages are a bigger problem than the scalability issues it claims to solve. Albeit relatively young and obviously brilliant, Solana developers still have a long way to go in developing their blockchain to industry standards. A mobile phone project is somewhere down in the hierarchy in terms of relevance. Any true enthusiast will choose a stable and secure Solana blockchain over a Solana smartphone. $1000 for Solana Saga even makes this decision more likely.</p>\n\n\n\n<p>Anyways, “numbers go up”; anything to bring this to fruition is considered fair in the <a href=\"/next-five-years-in-the-crypto-space/\">crypto space</a>. Osom probably received much-needed funding as part of the deal. Pushing back productions and overhauling functionalities to integrate web3 support isn’t an easy decision. However, this partnership could afford to wait. A stable and more reputable blockchain fits in better. Solana might satisfy the latter, but can’t say the same about the former. At least, the beta testing stage should be done first.</p>\n\n\n\n<p>If the crypto space and the world is ready for a blockchain smartphone is uncertain too. We are hardly ever ready, but penetrating a blockchain phone into the gadget market will take some advanced effort and marketing skills. While Solana might have financial strength, it goes beyond that.</p>\n\n\n\n<p>Solana’s price shot up 30% on the announcement; it’s fair to say that the first goal was achieved. The big doubt is on the success of the Solana Saga in penetrating the market and functioning to users’ taste…this is even more important. There should be a backup plan in case the Solana blockchain goes off unexpectedly (or expectedly); they will be needing that…a lot. Not technical advice though, I’ll be looking forward to Saga too.</p>\n",
+    "content": "\n<!-- missing-image: 2022/12/Saga-Black.png | solana smartphone -->\n\n\n\n<p>A blockchain-powered smartphone is a popular topic, despite not being in relevant existence. A topic of widespread discussions and rumors over the years. Building the core functionalities of a smart device on the blockchain is expected to add a layer of privacy, security, anonymity, and overall improved performance. Relative to contemporary gadgets; a device built around the blockchain should have more flexible support for the decentralized web, seamless value exchange facilities, and other provisions of blockchain technology. While many blockchain enthusiasts will be expecting top-level immutability in a blockchain-focused smartphone; everything about a blockchain phone has been mere speculation…a Saga.</p>\n\n\n\n<p>Looks like we are close to the end of a long-running Saga.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*qDFMphxuVzAjlhUv.png\" alt=\"\"/></figure>\n\n\n\n<p>Privacy-focused tech company — Osom, has announced that it would be partnering with a popular blockchain project —<a href=\"https://www.coingecko.com/en/coins/solana\"> Solana </a>to produce Solana Saga; a blockchain-focused smartphone built on the Solana blockchain. Solana Saga is an improvement from Osom’s OV1 which was expected to be released later this year. As part of the partnership; Solana Saga will be released with core functionalities built on the Solana blockchain.</p>\n\n\n\n<p>When not switched off by the validators; Solana is a super-fast blockchain featuring support for smart contracts and decentralized applications. Dubbed ‘Ethereum killer’ (a name it shares with tons of other similar projects), Solana presents faster and cheaper transactions relative to the Ethereum blockchain. Thanks to an overall improved throughput; Solana boasts a rich ecosystem with a handful of reputable projects, mostly NFT and DeFi projects.</p>\n\n\n\n<p>Working on the Solana Saga, the blockchain project will be looking to team up with the Osom team and integrate Solana blockchain into the core functionalities of the device. Efficient support for Web3 applications will surely be the main feature of the Solana Saga. Osom is already hands-on with privacy as a feature, they will be looking to develop blockchain-level privacy with the Solana team.</p>\n\n\n\n<p>Solana Saga will run on Android OS and flaunt some impressive memory and processor features. 512GB storage memory and 12GB RAM; Solana Saga fits into the everyday smartphone user’s memory capacity cravings. A big 6.6-inch screen and a 50MP rear camera quality. Saga will come with some pretty attractive features and bodywork as well. It is expected to be rolled out in 2023 with pre-orders underway already.</p>\n\n\n\n<p>Well, my opinion probably doesn’t even matter; Just like the Solana coin, Solana Saga will be surely swooped by a sea of buyers. Part of the perks includes an NFT, I’d expect an NFT sort of craving for the new Solana phone. With Sam and his co ‘researchers’ from the Alameda group putting their weight behind any Solana project, there’s surely enough purchasing power on the way.</p>\n\n\n\n<p>A mobile phone project for a blockchain that “is still in its beta-testing phase” is an audacious move…unarguably. A dollar for every time Solana blockchain goes off would make anyone rich; pun intended. Solana’s instability and regular outages are a bigger problem than the scalability issues it claims to solve. Albeit relatively young and obviously brilliant, Solana developers still have a long way to go in developing their blockchain to industry standards. A mobile phone project is somewhere down in the hierarchy in terms of relevance. Any true enthusiast will choose a stable and secure Solana blockchain over a Solana smartphone. $1000 for Solana Saga even makes this decision more likely.</p>\n\n\n\n<p>Anyways, “numbers go up”; anything to bring this to fruition is considered fair in the <a href=\"/next-five-years-in-the-crypto-space/\">crypto space</a>. Osom probably received much-needed funding as part of the deal. Pushing back productions and overhauling functionalities to integrate web3 support isn’t an easy decision. However, this partnership could afford to wait. A stable and more reputable blockchain fits in better. Solana might satisfy the latter, but can’t say the same about the former. At least, the beta testing stage should be done first.</p>\n\n\n\n<p>If the crypto space and the world is ready for a blockchain smartphone is uncertain too. We are hardly ever ready, but penetrating a blockchain phone into the gadget market will take some advanced effort and marketing skills. While Solana might have financial strength, it goes beyond that.</p>\n\n\n\n<p>Solana’s price shot up 30% on the announcement; it’s fair to say that the first goal was achieved. The big doubt is on the success of the Solana Saga in penetrating the market and functioning to users’ taste…this is even more important. There should be a backup plan in case the Solana blockchain goes off unexpectedly (or expectedly); they will be needing that…a lot. Not technical advice though, I’ll be looking forward to Saga too.</p>\n",
     "categories": [
       16
     ],
@@ -1994,7 +1980,7 @@
       19,
       77
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Saga-Black.png",
+    "featuredImage": "",
     "seoTitle": "The Saga: Solana is building a blockchain-based smartphone. - CryptocurrencyScripts",
     "seoDescription": "Saga is Solana's flagship blockchain-powered smartphone. The developments continue as release draw closer. What does the Saga offer?",
     "readingTime": "4 minutes"
@@ -2007,7 +1993,7 @@
     "title": "2022 Bear market: The ‘Big players’ ruined the game.",
     "excerpt": "<p>The bear market was worsened by tons of very unsavory developments pioneered by the big players in the space. The worst might still be on its way</p>\n",
     "excerptText": "The bear market was worsened by tons of very unsavory developments pioneered by the big players in the space. The worst might still be on its way",
-    "content": "\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"682\" src=\"https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/graph-3078540_1280.png\" alt=\"bear market\n\" class=\"wp-image-274\" /></figure>\n\n\n\n<p>“Your last chance to buy bitcoin at $30K” may sound like a failed prediction, but on a second and deeper thought, your favorite influencer and ‘trader’ might be right. Judging from recent events, bitcoin at 30k is a huge target and is growing further every day. “Plan B” might have gotten his $100,000 bitcoin prediction wrong, but he’ll have more issues if he actually followed his own analysis and bought through them. Most influencers are too clever to follow their own predictions anyways. No jibe about his brilliance anyways, his analyses are still reasonable. Unfortunately, the crypto market hardly follows ‘fundamentals’</p>\n\n\n\n<p>Bitcoin was close to some historic values. $69,000 would have been an orgasmic figure, things like that don’t happen too often…naturally. A slow and rather disappointing regression followed; hitting lower points and breaking downward resistances, bitcoin’s off-brake downtrend pulled the rest of the crypto market into a great depression. The bull market looked all synthetic; the market always looked programmed, but this time it was close to obvious. A total market capitalization of $5 trillion was realistic. If bitcoin reached the $100,000 target, that would have been easily possible…</p>\n\n\n\n<p>Everyone is a hero in a bull market. Billion-dollar meme coin projects, tons of high-profile airdrops, invincible traders, and ‘rich folks’. The buzz was felt worldwide; Peter Schiff tried to warn everyone and squeeze in his gold superiority arguments along the line. Wasn’t a really good time for him; can’t say the same about the current situation.</p>\n\n\n\n<p>Under the flourishing market, a number of projects rose to absolute fame and reveled in bitcoin’s glory to create wealth…and a little bit of utility. Corny developers had their feast and quickly filled the space with tons of projects built in the shortest time by a team of rookies who joined the space when Elon Musk was riding his doge to the moon. Heard he’s got a court case to attend to in that respect. Well, the dogefather went from moon to court, not a bad move…at all. I’m certain he has enough wits to pull that one off, easily.</p>\n\n\n\n<p>Elon’s SNL session marked the absolute top for bitcoin and dogeCoin. I’m forever skeptical about the “to the moon” slogan. Things gradually went from bright to dim and the bandwagon of mainstream artists claiming to have adopted blockchain technology quickly began to disperse. Lil Yachty and Soulja Boy made more from their shills than they ever made from jumping in and out of the booth. Making money has never been so easy. ‘Lil Boat’ never bothered to release an album since then. I wouldn’t blame him though, his last one was forgotten too quickly and he certainly has more people listening to his shills than his mumble raps.</p>\n\n\n\n<p>Do Kwon at the peak of his wealth might be worth a few billion, but his ego was worth many times that figure. It’s logical anyways, <a href=\"/algorithmic-stablecoins-the-future-of-stablecoins/\">USDC</a> was meant to die by his hands; the reverse was the case but he did put up a good fight. Unfortunately, LUNA investors took all the hit while he was left to worry about a strange knock on his door. The Luna2.0 incentive must have saved him from more strange knocks. Airdrop recipients who managed to sell at launch probably made some of their money back. Can’t say the same about those who held on. The new Luna is 90% down already, and the old Luna…you’ll need a stick to count the zeros. All good, it was fun while it lasted.</p>\n\n\n\n<p>A few friends were comfortably living off the returns they got on the bitcoin they locked on Celsius’ lending platform. The temperature quickly got too hot and it was all close to melting. Don’t know the exact degree but somewhere above the boiling point of water. Celsius claimed to be decentralized, but just like my bank, users’ funds were locked when the market conditions became ‘unfavorable’. Alright, they offered more returns than my bank anyways, so I’d still stick to the juicier offer, even if it means risking being liquidated along with the rest of the market.</p>\n\n\n\n<p>3AC? A very long story I’d love to skip…</p>\n\n\n\n<p>While traders’ and investors’ greed rose to its highest levels; developers’ and project teams’ egos and arrogance also grew to similar levels. You could get the coldest replies for suggesting a fix for some discovered bugs. Who cares about bugs and fixes when prices are going haywire and investors are rugged slowly and swiftly? The big players in the space basked in the health market to fill up their pockets and cared less about the feasibility of their solutions and the sustainability of their strategies.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*Ws0Eg86JTw56ZLJA.png\" alt=\"\"/></figure>\n\n\n\n<p>The real argument is if they had any strategy at all. LUNA and UST’s collapse probably clouded a lot of events, but a few other stablecoins got pretty unstable. Justin Sun mastered the act of following the trend; USDD was basically born in an attempt to bring the Luna sort of price growth to the Tron ecosystem. USDD was in no way an improvement from UST. Just another copy facing the same issue. In Mr. Sun’s case, $600 million is an easier war to fight. USDD stays de-pegged for a number of days now. His Excellency will ultimately do something when his <a href=\"https://www.coingecko.com/learn/what-are-decentralized-stablecoins\">stablecoin</a> gets to the same price as Cardano.</p>\n\n\n\n<p>It’s another situation where I find enough reason to justify bitcoin maximalists’ stand on altcoins and any other thing apart from bitcoin. The orange coin’s tragic fall to $17,000 is a result of these irregularities from ‘shitcoin’ projects. that name has never been more proper. Microstrategy will have to bear their losses for now while Elon Musk gets himself a lawyer, there are a few hundred billion on the line. The rest of the space will have to hope we don’t fall into a proper “great depression”</p>\n",
+    "content": "\n<!-- missing-image: 2022/12/graph-3078540_1280.png | bear market -->\n\n\n\n<p>“Your last chance to buy bitcoin at $30K” may sound like a failed prediction, but on a second and deeper thought, your favorite influencer and ‘trader’ might be right. Judging from recent events, bitcoin at 30k is a huge target and is growing further every day. “Plan B” might have gotten his $100,000 bitcoin prediction wrong, but he’ll have more issues if he actually followed his own analysis and bought through them. Most influencers are too clever to follow their own predictions anyways. No jibe about his brilliance anyways, his analyses are still reasonable. Unfortunately, the crypto market hardly follows ‘fundamentals’</p>\n\n\n\n<p>Bitcoin was close to some historic values. $69,000 would have been an orgasmic figure, things like that don’t happen too often…naturally. A slow and rather disappointing regression followed; hitting lower points and breaking downward resistances, bitcoin’s off-brake downtrend pulled the rest of the crypto market into a great depression. The bull market looked all synthetic; the market always looked programmed, but this time it was close to obvious. A total market capitalization of $5 trillion was realistic. If bitcoin reached the $100,000 target, that would have been easily possible…</p>\n\n\n\n<p>Everyone is a hero in a bull market. Billion-dollar meme coin projects, tons of high-profile airdrops, invincible traders, and ‘rich folks’. The buzz was felt worldwide; Peter Schiff tried to warn everyone and squeeze in his gold superiority arguments along the line. Wasn’t a really good time for him; can’t say the same about the current situation.</p>\n\n\n\n<p>Under the flourishing market, a number of projects rose to absolute fame and reveled in bitcoin’s glory to create wealth…and a little bit of utility. Corny developers had their feast and quickly filled the space with tons of projects built in the shortest time by a team of rookies who joined the space when Elon Musk was riding his doge to the moon. Heard he’s got a court case to attend to in that respect. Well, the dogefather went from moon to court, not a bad move…at all. I’m certain he has enough wits to pull that one off, easily.</p>\n\n\n\n<p>Elon’s SNL session marked the absolute top for bitcoin and dogeCoin. I’m forever skeptical about the “to the moon” slogan. Things gradually went from bright to dim and the bandwagon of mainstream artists claiming to have adopted blockchain technology quickly began to disperse. Lil Yachty and Soulja Boy made more from their shills than they ever made from jumping in and out of the booth. Making money has never been so easy. ‘Lil Boat’ never bothered to release an album since then. I wouldn’t blame him though, his last one was forgotten too quickly and he certainly has more people listening to his shills than his mumble raps.</p>\n\n\n\n<p>Do Kwon at the peak of his wealth might be worth a few billion, but his ego was worth many times that figure. It’s logical anyways, <a href=\"/algorithmic-stablecoins-the-future-of-stablecoins/\">USDC</a> was meant to die by his hands; the reverse was the case but he did put up a good fight. Unfortunately, LUNA investors took all the hit while he was left to worry about a strange knock on his door. The Luna2.0 incentive must have saved him from more strange knocks. Airdrop recipients who managed to sell at launch probably made some of their money back. Can’t say the same about those who held on. The new Luna is 90% down already, and the old Luna…you’ll need a stick to count the zeros. All good, it was fun while it lasted.</p>\n\n\n\n<p>A few friends were comfortably living off the returns they got on the bitcoin they locked on Celsius’ lending platform. The temperature quickly got too hot and it was all close to melting. Don’t know the exact degree but somewhere above the boiling point of water. Celsius claimed to be decentralized, but just like my bank, users’ funds were locked when the market conditions became ‘unfavorable’. Alright, they offered more returns than my bank anyways, so I’d still stick to the juicier offer, even if it means risking being liquidated along with the rest of the market.</p>\n\n\n\n<p>3AC? A very long story I’d love to skip…</p>\n\n\n\n<p>While traders’ and investors’ greed rose to its highest levels; developers’ and project teams’ egos and arrogance also grew to similar levels. You could get the coldest replies for suggesting a fix for some discovered bugs. Who cares about bugs and fixes when prices are going haywire and investors are rugged slowly and swiftly? The big players in the space basked in the health market to fill up their pockets and cared less about the feasibility of their solutions and the sustainability of their strategies.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*Ws0Eg86JTw56ZLJA.png\" alt=\"\"/></figure>\n\n\n\n<p>The real argument is if they had any strategy at all. LUNA and UST’s collapse probably clouded a lot of events, but a few other stablecoins got pretty unstable. Justin Sun mastered the act of following the trend; USDD was basically born in an attempt to bring the Luna sort of price growth to the Tron ecosystem. USDD was in no way an improvement from UST. Just another copy facing the same issue. In Mr. Sun’s case, $600 million is an easier war to fight. USDD stays de-pegged for a number of days now. His Excellency will ultimately do something when his <a href=\"https://www.coingecko.com/learn/what-are-decentralized-stablecoins\">stablecoin</a> gets to the same price as Cardano.</p>\n\n\n\n<p>It’s another situation where I find enough reason to justify bitcoin maximalists’ stand on altcoins and any other thing apart from bitcoin. The orange coin’s tragic fall to $17,000 is a result of these irregularities from ‘shitcoin’ projects. that name has never been more proper. Microstrategy will have to bear their losses for now while Elon Musk gets himself a lawyer, there are a few hundred billion on the line. The rest of the space will have to hope we don’t fall into a proper “great depression”</p>\n",
     "categories": [
       33
     ],
@@ -2019,7 +2005,7 @@
       23,
       69
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/graph-3078540_1280.png",
+    "featuredImage": "",
     "seoTitle": "2022 Bear market: The ‘Big players’ ruined the game. - CryptocurrencyScripts",
     "seoDescription": "The bear market was worsened by tons of very unsavory developments pioneered by the big players in the space. The worst might still be on its way",
     "readingTime": "5 minutes"
@@ -2044,7 +2030,7 @@
       49,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Popular-Rapper-Soulja-Boy-Aims-Sights-on-Bitcoin-After-Making-Millions-off-Crypto-Currency.jpg",
+    "featuredImage": "",
     "seoTitle": "Newbie to “crypto rich”: 4 tips for your journey. - CryptocurrencyScripts",
     "seoDescription": "Going from being overwhelmed by the crypto space to being crypto rich is the dream of many crypto enthusiasts. This is very possible, how?",
     "readingTime": "4 minutes"
@@ -2057,7 +2043,7 @@
     "title": "Admit it; you’re doing crypto the wrong way!",
     "excerpt": "<p>crypto investing can be hard, it is super easy to get it wrong and super hard to get it right. You&#8217;ve been doing it wrong, ho</p>\n",
     "excerptText": "crypto investing can be hard, it is super easy to get it wrong and super hard to get it right. You&#8217;ve been doing it wrong, ho",
-    "content": "\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"682\" src=\"https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/graph-3078540_1280.png\" alt=\"crypto investing\n\" class=\"wp-image-274\" /></figure>\n\n\n\n<p>Like a merchant, you’ve repeatedly bought and sold a number of <a href=\"/next-five-years-in-the-crypto-space/\">cryptocurrencies</a>. It’s fascinating, digital assets have created a space of equal access to objects of financial improvement. Regardless of your social caste and financial hierarchy, there is only a little barrier between you and your next cryptocurrency purchase…or sale. Millions have trooped in and in only a decade, the number of cryptocurrency investors has grown as fast as bitcoin’s price. In the right sense, it’s a bit faster.</p>\n\n\n\n<p>Buzzwords apart, cryptocurrency and blockchain are both impressive stuff. The solutions and how everything is structured are welcoming. Well, crypto Twitter can be toxic but isn’t it the same with social media as a whole?</p>\n\n\n\n<p>You’ve been fortunate enough and your net cryptocurrency investment has been greatly profitable for you. Congratulations, if there’s anything the past month has thought us, it’s that making profits in crypto isn’t as easy as it seems.</p>\n\n\n\n<p>As long as you make profits, the conviction is that you’re doing it right. That’s exactly how it looks. If it’s the other way around; you feel you’re not getting it right, in short term. Investors who have mastered the art of ‘flipping’ can relate to swinging profits for profits…sometimes.<br>But if you can relate to any of these, then you are doing crypto wrongly. Regardless if you’re in profits or not.</p>\n\n\n\n<p>Doing any of these is in fact the wrong way:</p>\n\n\n\n<h4 class=\"wp-block-heading\">Fear of missing out&nbsp;[FOMO]</h4>\n\n\n\n<p>So, you just heard that this project is about to announce a ‘huge’ partnership; maybe they already did. Price is going haywire and the Twitter thread is going in the same direction. You’re scared, scared to miss out on the next 1000x. you’re not alone, we are all in this together.</p>\n\n\n\n<p>The most ridiculous cryptocurrency price rages are fueled by investors jumping in with little or no resistance. The DYOR rule is quickly forgotten and the dumb money keeps flowing in. sometimes this works. Other times, the dumb money becomes exit liquidity for earlier investors, and bag holders are made. Well; someone needs to take the shot, “scared money makes no money” anyways.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Buy high, sell&nbsp;low.</h4>\n\n\n\n<p>Alright, you just aped in. the Fear of missing out won. Now you’re sitting on a bag of a token whose price keeps dropping. Sometimes the price is only stagnant and it’s easy to get impatient when those long green candles aren’t coming. What’s the move? Time to move on? I guess so; unto the next ‘gem’. This move is common and sometimes could save your investment, other times…well, the bloodbath continues.</p>\n\n\n\n<p>Cryptocurrency investments require well-thought patience and deliberation. Good research should also influence your decision to move on and test different water.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Fear of getting stuck&nbsp;[FOGS]</h4>\n\n\n\n<p>Pretty much like the above; you simply don’t want to be the last holder of this token. The charts aren’t looking great and most importantly, the community isn’t looking impressed anymore. The most anticipated move is more dumps. Price is already down, you’re probably in loss or reduced profits. Without due research, holding on to your bags doesn’t feel like the right thing to do. Cryptocurrency is ‘cruel’ and getting stuck is a very possible situation. Oh well, if your fears win, you take the dump otherwise, bagholding will continue. Whichever one, you’re probably not wrong.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Living on delusions</h4>\n\n\n\n<p>For some memecoins, a $50 purchase gets you millions or even billions of tokens. For some investors, this is a sure bet to the millions. If the token ever hits a dollar, you’ll be on the same list as Jeff Greene. Delusional, a popular hopium. For a project with over a trillion tokens, reaching one-tenth of a cent is a face-melting move. As face melting as that of dogecoin and <a href=\"http://coingecko.com/en/coins/shiba-inu\">Shiba Inu</a>. Well, many Shiba Inu holders are waiting on the dollar mark to cash in on their millions.</p>\n\n\n\n<p>It’s risky to use the word ‘impossible’ in crypto but some outrageous expectations are simply not thoughtful and wrong. Who doesn’t wish to turn 50 into a million? If $8,000 could grow into over $5 billion, then anything can happen. But accepting reality is more relaxing than living in delusions.</p>\n\n\n\n<p>Admit it, you can relate to at least one of the above. Fortunately, investing in cryptocurrency doesn’t have any known formulae. The only thing that exists are tactics that work most of the time. In the real sense, even the cleverest strategies could fail and the dumbest ones could end in mind-blowing success.</p>\n",
+    "content": "\n<!-- missing-image: 2022/12/graph-3078540_1280.png | crypto investing -->\n\n\n\n<p>Like a merchant, you’ve repeatedly bought and sold a number of <a href=\"/next-five-years-in-the-crypto-space/\">cryptocurrencies</a>. It’s fascinating, digital assets have created a space of equal access to objects of financial improvement. Regardless of your social caste and financial hierarchy, there is only a little barrier between you and your next cryptocurrency purchase…or sale. Millions have trooped in and in only a decade, the number of cryptocurrency investors has grown as fast as bitcoin’s price. In the right sense, it’s a bit faster.</p>\n\n\n\n<p>Buzzwords apart, cryptocurrency and blockchain are both impressive stuff. The solutions and how everything is structured are welcoming. Well, crypto Twitter can be toxic but isn’t it the same with social media as a whole?</p>\n\n\n\n<p>You’ve been fortunate enough and your net cryptocurrency investment has been greatly profitable for you. Congratulations, if there’s anything the past month has thought us, it’s that making profits in crypto isn’t as easy as it seems.</p>\n\n\n\n<p>As long as you make profits, the conviction is that you’re doing it right. That’s exactly how it looks. If it’s the other way around; you feel you’re not getting it right, in short term. Investors who have mastered the art of ‘flipping’ can relate to swinging profits for profits…sometimes.<br>But if you can relate to any of these, then you are doing crypto wrongly. Regardless if you’re in profits or not.</p>\n\n\n\n<p>Doing any of these is in fact the wrong way:</p>\n\n\n\n<h4 class=\"wp-block-heading\">Fear of missing out&nbsp;[FOMO]</h4>\n\n\n\n<p>So, you just heard that this project is about to announce a ‘huge’ partnership; maybe they already did. Price is going haywire and the Twitter thread is going in the same direction. You’re scared, scared to miss out on the next 1000x. you’re not alone, we are all in this together.</p>\n\n\n\n<p>The most ridiculous cryptocurrency price rages are fueled by investors jumping in with little or no resistance. The DYOR rule is quickly forgotten and the dumb money keeps flowing in. sometimes this works. Other times, the dumb money becomes exit liquidity for earlier investors, and bag holders are made. Well; someone needs to take the shot, “scared money makes no money” anyways.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Buy high, sell&nbsp;low.</h4>\n\n\n\n<p>Alright, you just aped in. the Fear of missing out won. Now you’re sitting on a bag of a token whose price keeps dropping. Sometimes the price is only stagnant and it’s easy to get impatient when those long green candles aren’t coming. What’s the move? Time to move on? I guess so; unto the next ‘gem’. This move is common and sometimes could save your investment, other times…well, the bloodbath continues.</p>\n\n\n\n<p>Cryptocurrency investments require well-thought patience and deliberation. Good research should also influence your decision to move on and test different water.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Fear of getting stuck&nbsp;[FOGS]</h4>\n\n\n\n<p>Pretty much like the above; you simply don’t want to be the last holder of this token. The charts aren’t looking great and most importantly, the community isn’t looking impressed anymore. The most anticipated move is more dumps. Price is already down, you’re probably in loss or reduced profits. Without due research, holding on to your bags doesn’t feel like the right thing to do. Cryptocurrency is ‘cruel’ and getting stuck is a very possible situation. Oh well, if your fears win, you take the dump otherwise, bagholding will continue. Whichever one, you’re probably not wrong.</p>\n\n\n\n<h4 class=\"wp-block-heading\">Living on delusions</h4>\n\n\n\n<p>For some memecoins, a $50 purchase gets you millions or even billions of tokens. For some investors, this is a sure bet to the millions. If the token ever hits a dollar, you’ll be on the same list as Jeff Greene. Delusional, a popular hopium. For a project with over a trillion tokens, reaching one-tenth of a cent is a face-melting move. As face melting as that of dogecoin and <a href=\"http://coingecko.com/en/coins/shiba-inu\">Shiba Inu</a>. Well, many Shiba Inu holders are waiting on the dollar mark to cash in on their millions.</p>\n\n\n\n<p>It’s risky to use the word ‘impossible’ in crypto but some outrageous expectations are simply not thoughtful and wrong. Who doesn’t wish to turn 50 into a million? If $8,000 could grow into over $5 billion, then anything can happen. But accepting reality is more relaxing than living in delusions.</p>\n\n\n\n<p>Admit it, you can relate to at least one of the above. Fortunately, investing in cryptocurrency doesn’t have any known formulae. The only thing that exists are tactics that work most of the time. In the real sense, even the cleverest strategies could fail and the dumbest ones could end in mind-blowing success.</p>\n",
     "categories": [
       16
     ],
@@ -2069,7 +2055,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/graph-3078540_1280.png",
+    "featuredImage": "",
     "seoTitle": "Admit it; you’re doing crypto the wrong way! - CryptocurrencyScripts",
     "seoDescription": "crypto investing can be hard, it is super easy to get it wrong and super hard to get it right. You've been doing it wrong, ho",
     "readingTime": "4 minutes"
@@ -2094,7 +2080,7 @@
       49,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/stoplimit-chart.png",
+    "featuredImage": "",
     "seoTitle": "Bear market: A real test. - CryptocurrencyScripts",
     "seoDescription": "the bear market is everything you dreaded. But it makes real winners too. One more drop and you wish you took profits. A real test, are you willing to stand it?",
     "readingTime": "4 minutes"
@@ -2120,7 +2106,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/image-3375235_1280.png",
+    "featuredImage": "",
     "seoTitle": "Next Five years in the crypto space. - CryptocurrencyScripts",
     "seoDescription": "cryptocurrency and blockchain technology are both going deep into the future, we take a look at what the next five years in the crypto space is looking like.",
     "readingTime": "5 minutes"
@@ -2133,7 +2119,7 @@
     "title": "Accessible Virtual Reality facilities will boost industrial productivity.",
     "excerpt": "<p>Virtual reality systems could improve various systems greatly, but this can only happen if they are made availablee.</p>\n",
     "excerptText": "Virtual reality systems could improve various systems greatly, but this can only happen if they are made availablee.",
-    "content": "\n<h3 class=\"wp-block-heading\"></h3>\n\n\n\n<figure class=\"wp-block-image size-large\"><img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"636\" src=\"https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/vr-g1fc73f562_1920.jpg\" alt=\"virtual reality\" class=\"wp-image-238\" /></figure>\n\n\n\n<p>Human communications took a huge turn during the COVID-19 pandemic; a bizarre shift. Healthy communication during the pandemic is one that involved the least contact between the communicating parties. With social life crippled to its lowest level ever, virtual communications technologies were adopted where possible to sustain communication and industrial productivity. Social media and video conferencing tools were the biggest winners from the pandemic. Yet, they were unable to mimic normal human interactions. Mainly due to their inability to convey emotion and ‘touch’.</p>\n\n\n\n<p>Virtual reality solutions rose in prominence and offered high throughput walk-throughs where these other alternatives failed. Thanks to the pandemic, VR has evolved from a fun tool for gaming and recreational activities to an advanced human communication tool. With its potentials and applications growing since then; Mark Zuckerberg’s Facebook rebranded to Meta to reflect its plans to make a deep dive into researching and building human communication solutions using Virtual reality technologies. Big tech companies are jumping on the trend with talks of building a complete virtual world making major headlines throughout the last quarter of 2021.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*G0YAP3YQ5fEt5nrB.jpg\" alt=\"\"/></figure>\n\n\n\n<p>Metaverse — the general name for the virtual world built using VR technologies is a major discussion amongst prominent role players in the technology sector. The Metaverse will feature personalized avatars built using VR and Non-fungible token (NFT) technologies. Coined by Neal Stephenson in his 1992 novel, “Snow Crash,” and popularized by cryptocurrency and blockchain projects; the metaverse is an attempt to (re)create a world outside our world that exists in our world. That must have been tough to read. Well, it’s probably the most straightforward description of what the metaverse really is.</p>\n\n\n\n<p>Using a combination of virtual reality and decentralized digital art technologies, tech companies and startups are working to create a world where we exist in simulation and perform certain interactive activities. The only difference is, that we are not doing this in ‘real’. Remember those games where you’ll have to select an avatar that represents you? this is something similar but once again it’s not just a game.</p>\n\n\n\n<p>Different sectors are currently exploring ways of utilizing Virtual reality technology. From a whole pain management technology in health facilities built using VR technology to virtual 3D house models with close to real-life effects used by construction companies. The ‘pandemic communication tool’ is fast taking its place in our everyday life.</p>\n\n\n\n<p>Normal physical human communication still remains undefeated but VR solutions are presenting interesting ways to enhance communication and bridge the conditional gaps in human communication through a readily available means of making sensational communications.</p>\n\n\n\n<p>Virtual Reality technology is great, but here’s the deal-breaker; it doesn’t come cheap…at all. An efficient VR headset costs anywhere between $50 to $1000. Setting up a complete VR facility cost an excess of $2,000 to multiple time this figure. In addition to the costly and relatively scarce facilities, Virtual reality management personnel aren’t so rampant and might cost significantly to hire.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*51joQ-qo-RUIps6Z.jpeg\" alt=\"\"/></figure>\n\n\n\n<p>Like the early days of computers and smartphones, the cost of setting up and managing an efficient VR facility is one of the major factors limiting its adoption. Currently, only high-budget companies and institutions are able to properly integrate VR technologies into their routine procedures. Average companies can only manage to set up improvisational VR or low quality setups that hardly satisfy their purpose.</p>\n\n\n\n<p>Post-pandemic workplaces and industries have come to terms with virtualized communication alternatives. Many workplaces still have ‘work from home’ options for staff. Trimming down the workplace capacity has some advantages — saved cost and enhanced productivity due to comfortable settings.</p>\n\n\n\n<p>Different sectors could benefit greatly from VR technologies if made easily affordable.</p>\n\n\n\n<p>Construction industries’ Virtual 3D housing model when fully harnessed will create cheaper house planning and offer house owners a true feel of their houses before proper completion. This will enable them to make changes to their proposed structure without tangible extra costs.</p>\n\n\n\n<p>Virtual learning which became more popular during the pandemic has developed post-pandemic. Educational institutions are exploring ways to leverage VR technologies to improve the learning process and engage even more students. Distant learning programs powered by virtual reality technology brings teacher closer to the students in much better ways than video conferences and chat rooms.</p>\n\n\n\n<p>Creative VR technologies are exploring ways to keep students engaged through fun learning processes powered by Virtual reality. This process is expected to culminate in better academic performance and the production of more qualified graduates.</p>\n\n\n\n<p>Corporate organizations have even more realistic applications of VR technologies; virtual meet-ups, virtual work offices, and virtual marketing outreaches. Financial institutions can cut a great percentage of the cost of developing and maintaining the workplace facility by using virtual alternatives where possible. Fortunately, many workplace procedures can be replaced by virtual alternatives. This will not only save costs but offer a faster way of doing things. Conveyance for meet-ups and marketing presentations would take just a few minutes if every concerned party can afford VR facilities. Turning up for emergency meetings is as easy as wearing a VR headset.</p>\n\n\n\n<p>While these brilliant uses of VR technology will inevitably boost the productivity of these industries and associated sectors, the cost of setting up VR facilities eats deep into the projected saved costs; this defeats the goal.</p>\n\n\n\n<p>Government subsidies, optimized production costs; a few work-throughs could help lower the cost of VR facilities. The latter is more feasible as government subsidies are limited and could have an even worse effect on the general economy. Tech companies should consider trimming the production cost to produce more affordable facilities. This can also be done by producing cheaper alternatives with basic yet efficient features. A widespread VR adoption will be a catalyst for the next phase of the workplace and general communication revolution.</p>\n",
+    "content": "\n<h3 class=\"wp-block-heading\"></h3>\n\n\n\n<!-- missing-image: 2022/12/vr-g1fc73f562_1920.jpg | virtual reality -->\n\n\n\n<p>Human communications took a huge turn during the COVID-19 pandemic; a bizarre shift. Healthy communication during the pandemic is one that involved the least contact between the communicating parties. With social life crippled to its lowest level ever, virtual communications technologies were adopted where possible to sustain communication and industrial productivity. Social media and video conferencing tools were the biggest winners from the pandemic. Yet, they were unable to mimic normal human interactions. Mainly due to their inability to convey emotion and ‘touch’.</p>\n\n\n\n<p>Virtual reality solutions rose in prominence and offered high throughput walk-throughs where these other alternatives failed. Thanks to the pandemic, VR has evolved from a fun tool for gaming and recreational activities to an advanced human communication tool. With its potentials and applications growing since then; Mark Zuckerberg’s Facebook rebranded to Meta to reflect its plans to make a deep dive into researching and building human communication solutions using Virtual reality technologies. Big tech companies are jumping on the trend with talks of building a complete virtual world making major headlines throughout the last quarter of 2021.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*G0YAP3YQ5fEt5nrB.jpg\" alt=\"\"/></figure>\n\n\n\n<p>Metaverse — the general name for the virtual world built using VR technologies is a major discussion amongst prominent role players in the technology sector. The Metaverse will feature personalized avatars built using VR and Non-fungible token (NFT) technologies. Coined by Neal Stephenson in his 1992 novel, “Snow Crash,” and popularized by cryptocurrency and blockchain projects; the metaverse is an attempt to (re)create a world outside our world that exists in our world. That must have been tough to read. Well, it’s probably the most straightforward description of what the metaverse really is.</p>\n\n\n\n<p>Using a combination of virtual reality and decentralized digital art technologies, tech companies and startups are working to create a world where we exist in simulation and perform certain interactive activities. The only difference is, that we are not doing this in ‘real’. Remember those games where you’ll have to select an avatar that represents you? this is something similar but once again it’s not just a game.</p>\n\n\n\n<p>Different sectors are currently exploring ways of utilizing Virtual reality technology. From a whole pain management technology in health facilities built using VR technology to virtual 3D house models with close to real-life effects used by construction companies. The ‘pandemic communication tool’ is fast taking its place in our everyday life.</p>\n\n\n\n<p>Normal physical human communication still remains undefeated but VR solutions are presenting interesting ways to enhance communication and bridge the conditional gaps in human communication through a readily available means of making sensational communications.</p>\n\n\n\n<p>Virtual Reality technology is great, but here’s the deal-breaker; it doesn’t come cheap…at all. An efficient VR headset costs anywhere between $50 to $1000. Setting up a complete VR facility cost an excess of $2,000 to multiple time this figure. In addition to the costly and relatively scarce facilities, Virtual reality management personnel aren’t so rampant and might cost significantly to hire.</p>\n\n\n\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"https://cdn-images-1.medium.com/max/1100/0*51joQ-qo-RUIps6Z.jpeg\" alt=\"\"/></figure>\n\n\n\n<p>Like the early days of computers and smartphones, the cost of setting up and managing an efficient VR facility is one of the major factors limiting its adoption. Currently, only high-budget companies and institutions are able to properly integrate VR technologies into their routine procedures. Average companies can only manage to set up improvisational VR or low quality setups that hardly satisfy their purpose.</p>\n\n\n\n<p>Post-pandemic workplaces and industries have come to terms with virtualized communication alternatives. Many workplaces still have ‘work from home’ options for staff. Trimming down the workplace capacity has some advantages — saved cost and enhanced productivity due to comfortable settings.</p>\n\n\n\n<p>Different sectors could benefit greatly from VR technologies if made easily affordable.</p>\n\n\n\n<p>Construction industries’ Virtual 3D housing model when fully harnessed will create cheaper house planning and offer house owners a true feel of their houses before proper completion. This will enable them to make changes to their proposed structure without tangible extra costs.</p>\n\n\n\n<p>Virtual learning which became more popular during the pandemic has developed post-pandemic. Educational institutions are exploring ways to leverage VR technologies to improve the learning process and engage even more students. Distant learning programs powered by virtual reality technology brings teacher closer to the students in much better ways than video conferences and chat rooms.</p>\n\n\n\n<p>Creative VR technologies are exploring ways to keep students engaged through fun learning processes powered by Virtual reality. This process is expected to culminate in better academic performance and the production of more qualified graduates.</p>\n\n\n\n<p>Corporate organizations have even more realistic applications of VR technologies; virtual meet-ups, virtual work offices, and virtual marketing outreaches. Financial institutions can cut a great percentage of the cost of developing and maintaining the workplace facility by using virtual alternatives where possible. Fortunately, many workplace procedures can be replaced by virtual alternatives. This will not only save costs but offer a faster way of doing things. Conveyance for meet-ups and marketing presentations would take just a few minutes if every concerned party can afford VR facilities. Turning up for emergency meetings is as easy as wearing a VR headset.</p>\n\n\n\n<p>While these brilliant uses of VR technology will inevitably boost the productivity of these industries and associated sectors, the cost of setting up VR facilities eats deep into the projected saved costs; this defeats the goal.</p>\n\n\n\n<p>Government subsidies, optimized production costs; a few work-throughs could help lower the cost of VR facilities. The latter is more feasible as government subsidies are limited and could have an even worse effect on the general economy. Tech companies should consider trimming the production cost to produce more affordable facilities. This can also be done by producing cheaper alternatives with basic yet efficient features. A widespread VR adoption will be a catalyst for the next phase of the workplace and general communication revolution.</p>\n",
     "categories": [
       33
     ],
@@ -2141,9 +2127,9 @@
       71,
       43,
       74,
-      73
+      72
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/vr-g1fc73f562_1920-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Accessible Virtual Reality facilities will boost industrial productivity. - CryptocurrencyScripts",
     "seoDescription": "Virtual reality systems could improve various systems greatly, but this can only happen if they are made available.",
     "readingTime": "5 minutes"
@@ -2165,10 +2151,9 @@
       19,
       23,
       43,
-      47,
       70
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/1652812944-16454960.jpg",
+    "featuredImage": "",
     "seoTitle": "What are SoulBound tokens? - CryptocurrencyScripts",
     "seoDescription": "Soulbound tokens are special identification NFTs designed to fit into mainstream systems in the best possible ways",
     "readingTime": "3 minutes"
@@ -2191,7 +2176,7 @@
       19,
       20
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bigtcoin-pizza-01.jpg",
+    "featuredImage": "",
     "seoTitle": "Should the cryptocurrency community reward Laszlo Hanyecs for his Bitcoin pizza trade? - CryptocurrencyScripts",
     "seoDescription": "Lazslo hanyecs traded his bitcoin for pizza, a move that changed the fate of the space, years later, it is not so good a trade. Does he deserve a reward?",
     "readingTime": "4 minutes"
@@ -2204,7 +2189,7 @@
     "title": "Algorithmic stablecoins; the future of stablecoins?",
     "excerpt": "<p>Algorithmic stablecoins maintable a stable price range through mathematically developed protocols, are they the future of stable crypto assets?</p>\n",
     "excerptText": "Algorithmic stablecoins maintable a stable price range through mathematically developed protocols, are they the future of stable crypto assets?",
-    "content": "\n<figure class=\"wp-block-image size-full\"><img loading=\"lazy\" decoding=\"async\" width=\"770\" height=\"569\" src=\"https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Terra-UST-Do-Kwon-770x569-1.jpg\" alt=\"algorithmic stablecoins\" class=\"wp-image-225\" /></figure>\n\n\n\n<p>Following the recent tragic developments in this space; ‘algorithmic stablecoins’ must be a huge caveat for you. Maybe there are exceptions such as when they have a 60% APY attached. I’ll always say it; cryptocurrency’s biggest achievement is, capturing human greed. When the yield is great, anything goes. In absence of tangible returns like this, most investors will pass up on anything involving <a href=\"https://www.coingecko.com/learn/what-are-stablecoins-top-5-stablecoins-by-market-cap\">stablecoins </a>backed by algorithms and computerized economic policies.</p>\n\n\n\n<p>Commodity-backed stablecoin projects are having a good time currently. The big argument used to be how Tether is backed ‘by air’ and should be cracked down. Taking a look at it again, it’s amazing how it managed to retain its dollar peg to date. We might have to re-calculate the strength of ‘air’.</p>\n\n\n\n<p>I’m still not a fan of Tether or other shady stablecoins backed by unverified commodities and fiat though.</p>\n\n\n\n<p>Terra blockchain’s Luna was on course for some incredible growth — price-wise, the ecosystem itself was booming. The foundation had billions in its reserves and the project founder was beaming with some serious ego. I’d recommend his interview on the fate of cryptocurrency projects as a reminder that nothing is too big to fail. That aged very badly and too fast, in my opinion.</p>\n\n\n\n<p>It was going great until Terra’s stablecoin lost its dollar peg and caused a ghastly downward spiral for the Terra ecosystem. The whole <a href=\"/post-war-ukraine-will-be-a-catalyst-for-digital-assets-growth/\">crypto</a> space was caught in the crossfire as bitcoin briefly traded below $26,000. Recovery hasn’t been easy and Terra’s LUNA and UST have since lost hope of a comeback.</p>\n\n\n\n<p>In contrast to commodity-backed stablecoins; algorithmic stablecoins are programmed to respond to presiding supply and demand forces in order to maintain a pre-defined peg; most popularly, the US dollar. Stablecoins’ algorithms might have tangible differences in their core functionalities but a major similarity is that they are backed by ‘mathematics’ and logic rather than real assets. As long as the logic controlling the functionality of the coins works, the supply and demand continue to vary and the price stays relatively stable and around the value of the pegged figure.</p>\n\n\n\n<p>The failure of Terra’s UST casts a shade on the growth of algorithmic stablecoins; but prior to this event, this concept was growing and was on track to pose a huge challenge for stablecoins backed by air and an efficient printer…pun intended.</p>\n\n\n\n<p>But despite the unfortunate events, algorithmic stablecoins still have a place in the crypto space and still have good chances of being the preferred medium of value preservation in the crypto space. If not for any reason, the fact that they are backed by the same concept that powers the whole space — logic, makes them more traditional.</p>\n\n\n\n<p>Tether, the most used stablecoin remains one of the blurriest operators in this space. Regulatory attempts have been channeled towards it but this hasn’t really resulted in a tangible breakthrough in at least making it a more transparent system. Popularly termed ‘cryptocurrency’s doomsday’, Tether’s stablecoins have reached a market capitalization of over $70 billion. Thanks to incessant and unexplained emission, billions of tokens pegged to the value of the United States dollar has filled the space. During this time, the value of cryptocurrencies has seen incredible growth as well. Yet, it will be hard for the most experienced crypto enthusiast to explain how exactly this stablecoin works and if it is fully backed.</p>\n\n\n\n<p>Commodity-backed stablecoins have become prominent figures in the crypto space. In addition to vague backing and conformation to legal specifications, they are controlled by one entity and are grossly centralized. The issuing organization controls the supply and distribution. Consider these issuing institutions the new Central Banks. They have since minted billions of dollars and are trading on the most reputable exchanges.</p>\n\n\n\n<p>Algorithmic stablecoins present a more transparent and decentralized alternative to these institutionalized and centralized stablecoins. With emission and distribution controlled by the community; and the peg maintained by a well-explained algorithm, they present a competent system for the preservation and transfer of stable value.</p>\n\n\n\n<p>When the heat settles and algorithmic stablecoin projects develop a sustainable stablecoin system, decentralized stablecoins will take their rightful place in the crypto space. There are no perfect systems and just like every new concept, algorithmic stablecoins are prone to early days inconsistencies; we have seen one of the most terrible instances in UST’s failure. If we are being realistic, there might be even more coming, but this does not mean that algorithmic stablecoins are dumb…at all.</p>\n",
+    "content": "\n<!-- missing-image: 2022/12/Terra-UST-Do-Kwon-770x569-1.jpg | algorithmic stablecoins -->\n\n\n\n<p>Following the recent tragic developments in this space; ‘algorithmic stablecoins’ must be a huge caveat for you. Maybe there are exceptions such as when they have a 60% APY attached. I’ll always say it; cryptocurrency’s biggest achievement is, capturing human greed. When the yield is great, anything goes. In absence of tangible returns like this, most investors will pass up on anything involving <a href=\"https://www.coingecko.com/learn/what-are-stablecoins-top-5-stablecoins-by-market-cap\">stablecoins </a>backed by algorithms and computerized economic policies.</p>\n\n\n\n<p>Commodity-backed stablecoin projects are having a good time currently. The big argument used to be how Tether is backed ‘by air’ and should be cracked down. Taking a look at it again, it’s amazing how it managed to retain its dollar peg to date. We might have to re-calculate the strength of ‘air’.</p>\n\n\n\n<p>I’m still not a fan of Tether or other shady stablecoins backed by unverified commodities and fiat though.</p>\n\n\n\n<p>Terra blockchain’s Luna was on course for some incredible growth — price-wise, the ecosystem itself was booming. The foundation had billions in its reserves and the project founder was beaming with some serious ego. I’d recommend his interview on the fate of cryptocurrency projects as a reminder that nothing is too big to fail. That aged very badly and too fast, in my opinion.</p>\n\n\n\n<p>It was going great until Terra’s stablecoin lost its dollar peg and caused a ghastly downward spiral for the Terra ecosystem. The whole <a href=\"/post-war-ukraine-will-be-a-catalyst-for-digital-assets-growth/\">crypto</a> space was caught in the crossfire as bitcoin briefly traded below $26,000. Recovery hasn’t been easy and Terra’s LUNA and UST have since lost hope of a comeback.</p>\n\n\n\n<p>In contrast to commodity-backed stablecoins; algorithmic stablecoins are programmed to respond to presiding supply and demand forces in order to maintain a pre-defined peg; most popularly, the US dollar. Stablecoins’ algorithms might have tangible differences in their core functionalities but a major similarity is that they are backed by ‘mathematics’ and logic rather than real assets. As long as the logic controlling the functionality of the coins works, the supply and demand continue to vary and the price stays relatively stable and around the value of the pegged figure.</p>\n\n\n\n<p>The failure of Terra’s UST casts a shade on the growth of algorithmic stablecoins; but prior to this event, this concept was growing and was on track to pose a huge challenge for stablecoins backed by air and an efficient printer…pun intended.</p>\n\n\n\n<p>But despite the unfortunate events, algorithmic stablecoins still have a place in the crypto space and still have good chances of being the preferred medium of value preservation in the crypto space. If not for any reason, the fact that they are backed by the same concept that powers the whole space — logic, makes them more traditional.</p>\n\n\n\n<p>Tether, the most used stablecoin remains one of the blurriest operators in this space. Regulatory attempts have been channeled towards it but this hasn’t really resulted in a tangible breakthrough in at least making it a more transparent system. Popularly termed ‘cryptocurrency’s doomsday’, Tether’s stablecoins have reached a market capitalization of over $70 billion. Thanks to incessant and unexplained emission, billions of tokens pegged to the value of the United States dollar has filled the space. During this time, the value of cryptocurrencies has seen incredible growth as well. Yet, it will be hard for the most experienced crypto enthusiast to explain how exactly this stablecoin works and if it is fully backed.</p>\n\n\n\n<p>Commodity-backed stablecoins have become prominent figures in the crypto space. In addition to vague backing and conformation to legal specifications, they are controlled by one entity and are grossly centralized. The issuing organization controls the supply and distribution. Consider these issuing institutions the new Central Banks. They have since minted billions of dollars and are trading on the most reputable exchanges.</p>\n\n\n\n<p>Algorithmic stablecoins present a more transparent and decentralized alternative to these institutionalized and centralized stablecoins. With emission and distribution controlled by the community; and the peg maintained by a well-explained algorithm, they present a competent system for the preservation and transfer of stable value.</p>\n\n\n\n<p>When the heat settles and algorithmic stablecoin projects develop a sustainable stablecoin system, decentralized stablecoins will take their rightful place in the crypto space. There are no perfect systems and just like every new concept, algorithmic stablecoins are prone to early days inconsistencies; we have seen one of the most terrible instances in UST’s failure. If we are being realistic, there might be even more coming, but this does not mean that algorithmic stablecoins are dumb…at all.</p>\n",
     "categories": [
       33
     ],
@@ -2215,7 +2200,7 @@
       69,
       67
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Terra-UST-Do-Kwon-770x569-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Algorithmic stablecoins; the future of stablecoins? - CryptocurrencyScripts",
     "seoDescription": "Algorithmic stablecoins maintable a stable price range through mathematically developed protocols, are they the future of stable crypto assets?",
     "readingTime": "4 minutes"
@@ -2234,7 +2219,7 @@
     ],
     "tags": [
       21,
-      64,
+      36,
       20,
       65,
       55
@@ -2262,10 +2247,9 @@
       19,
       50,
       23,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-4011305_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Ethereum will flip Bitcoin. But when? - CryptocurrencyScripts",
     "seoDescription": "Ethereum is bitcoin's biggest competitor, the Smart-contract originator is the closest cryptocurrency to bitcoin, it stands a chance of climbing to the top.",
     "readingTime": "4 minutes"
@@ -2290,7 +2274,7 @@
       23,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-g7f59bed74_1280.jpg",
+    "featuredImage": "",
     "seoTitle": "Pay in crypto: Popular platforms where cryptocurrency payment is accepted. - CryptocurrencyScripts",
     "seoDescription": "The cryptocurrency adoption is shaping up, popular merchants are accepting cryptocurrencies, here are some places you can pay in crypto.",
     "readingTime": "5 minutes"
@@ -2311,10 +2295,9 @@
       36,
       19,
       23,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/nft-g25cccde3d_1920.png",
+    "featuredImage": "",
     "seoTitle": "Non-Fungible Tokens might replace Netflix Subscriptions! - CryptocurrencyScripts",
     "seoDescription": "Non-fungible Tokens are becoming more relevant in the crypto space and spreading through mainstream sectors; will it replace the common daily processes?",
     "readingTime": "3 minutes"
@@ -2332,14 +2315,12 @@
       33
     ],
     "tags": [
-      62,
-      21,
       61,
+      21,
       36,
-      63,
       19
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-gbd34156c6_640.jpg",
+    "featuredImage": "",
     "seoTitle": "Love bitcoin? Buy Bitcoin cash. - CryptocurrencyScripts",
     "seoDescription": "Bitcoin cash is a popular fork of bitcoin, a section of the crypto space detest it for its history, but it has a role to play",
     "readingTime": "4 minutes"
@@ -2363,7 +2344,7 @@
       58,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/sothebys-bored-apes-1-1240x698-1.jpg",
+    "featuredImage": "",
     "seoTitle": "Bored Apes didn’t really need a DAO. - CryptocurrencyScripts",
     "seoDescription": "The APE DAO is powered by APE coin, Bored ape NFT holders will hope to participate politically using their APECOIN token. But, is this really important?",
     "readingTime": "4 minutes"
@@ -2386,7 +2367,7 @@
       55,
       56
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/portfolio.jpeg",
+    "featuredImage": "",
     "seoTitle": "Don’t ‘over-diversify’ your portfolio! - CryptocurrencyScripts",
     "seoDescription": "Splitting your investments is a good investment approach, but sometimes, it can burn hands. Here's a better way to diversify...",
     "readingTime": "3 minutes"
@@ -2408,10 +2389,9 @@
       36,
       19,
       53,
-      52,
-      54
+      52
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/bitcoin-g17f784e14_1280.jpg",
+    "featuredImage": "",
     "seoTitle": "Post-war Ukraine will be a catalyst for digital assets’ growth. - CryptocurrencyScripts",
     "seoDescription": "Ukraine continue to battle Russia in a war of supremacy. Cryptocurrency is a playing a major role. How will it fare in Ukraine when the war ends?",
     "readingTime": "4 minutes"
@@ -2432,11 +2412,10 @@
       36,
       19,
       49,
-      51,
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/defi.png",
+    "featuredImage": "",
     "seoTitle": "DeFi for Noobs. - CryptocurrencyScripts",
     "seoDescription": "What exactly is defi? and how does it even work? Find out!",
     "readingTime": "3 minutes"
@@ -2459,7 +2438,7 @@
       50,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/defi.png",
+    "featuredImage": "",
     "seoTitle": "Staking rewards and Liquidity Farming: Is DeFi ‘free money’? - CryptocurrencyScripts",
     "seoDescription": "Liquidity farming and asset staking are both lucrative opportunities for cryptocurrency investors. How profitable can they get?",
     "readingTime": "3 minutes"
@@ -2484,7 +2463,7 @@
       23,
       32
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/dex-874x437-1.png",
+    "featuredImage": "",
     "seoTitle": "Stay safe; use a Dex. - CryptocurrencyScripts",
     "seoDescription": "With the fallout in centralized cryptocurrency institutions, it's time to use safer alternatives.",
     "readingTime": "5 minutes"
@@ -2507,7 +2486,7 @@
       19,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/Dj7DXOSWsAIDXZR.jpg",
+    "featuredImage": "",
     "seoTitle": "CoinLore Review: An all-in-one asset tracking platform. - CryptocurrencyScripts",
     "seoDescription": "coinlore is an asset tracking application for cryptocurrency investors. Here's our experience.",
     "readingTime": "9 minutes"
@@ -2527,10 +2506,9 @@
     "tags": [
       36,
       19,
-      43,
-      47
+      43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/1652812944-16454960.jpg",
+    "featuredImage": "",
     "seoTitle": "How lucrative is the future of NFT? - CryptocurrencyScripts",
     "seoDescription": "NFTs are a tagged 'a bubble', how rewarding will they be in the future?",
     "readingTime": "4 minutes"
@@ -2555,7 +2533,7 @@
       46,
       45
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/FRObiBvWUAEnrJk.jpg",
+    "featuredImage": "",
     "seoTitle": "The Doge and the Twitterverse - CryptocurrencyScripts",
     "seoDescription": "Elon musk is a big fan of dogecoin, he owns twitter now, will we see doge integrated into the social platform?",
     "readingTime": "3 minutes"
@@ -2579,7 +2557,7 @@
       32,
       43
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/growth-3078544_640.png",
+    "featuredImage": "",
     "seoTitle": "Bitcoin can still trade above $100,000 in 2022 - CryptocurrencyScripts",
     "seoDescription": "Bitcoin is dashing away in price. The market is crumbling. Can the winter take a break?",
     "readingTime": "4 minutes"
@@ -2604,7 +2582,7 @@
       42,
       41
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/aptos.jpg",
+    "featuredImage": "",
     "seoTitle": "Survival struggle: Layer-1 edition. - CryptocurrencyScripts",
     "seoDescription": "Tons of layer-1 blockchain projects struggle for a place at the top, as the number of competitor increases, who will get to the top?",
     "readingTime": "4 minutes"
@@ -2629,7 +2607,7 @@
       37,
       39
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/cdb217f8e97fc1dbee3bf330b8928604.png",
+    "featuredImage": "",
     "seoTitle": "What the merge means for Ethereum blockchain. - CryptocurrencyScripts",
     "seoDescription": "Ethereum blockchain switched to Proof of stake consensus algorithm as part of the Ethereum 2.0 upgrade. This is what it means for the second largest blockchain network.",
     "readingTime": "4 minutes"
@@ -2653,7 +2631,7 @@
       32,
       35
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/FhTzr_KaAAIvUN5.jpg",
+    "featuredImage": "",
     "seoTitle": "Cryptocurrency is reserved in Memes!! - CryptocurrencyScripts",
     "seoDescription": "Following the collapse of FTX exchange, the proof of reserves program is showing just how bad institutions manage users' funds.",
     "readingTime": "3 minutes"
@@ -2678,7 +2656,7 @@
       23,
       32
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/8675309.jpg",
+    "featuredImage": "",
     "seoTitle": "How regulations impact crypto; positively - CryptocurrencyScripts",
     "seoDescription": "Regulating cryptocurrency will save investors from foul players; this have been attempted, it failed, it was never genuine.",
     "readingTime": "3 minutes"
@@ -2703,7 +2681,7 @@
       27,
       23
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/phishing-g94d2b9ea1_1920.jpg",
+    "featuredImage": "",
     "seoTitle": "Invest in crypto? No, steal it. - CryptocurrencyScripts",
     "seoDescription": "Cryptocurrency investors are fast losing their capitals to frauds and exploitations. Why spend so much investing when you can simply steal?",
     "readingTime": "3 minutes"
@@ -2727,7 +2705,7 @@
       23,
       22
     ],
-    "featuredImage": "https://cryptocurrencyscripts.com/wp-content/uploads/2022/12/stoplimit-chart.png",
+    "featuredImage": "",
     "seoTitle": "What is a Stop-limit order? - CryptocurrencyScripts",
     "seoDescription": "A stop-limit order is a programmed trade with set parameters according to which the trade will be executed once the parameters are met.",
     "readingTime": "6 minutes"

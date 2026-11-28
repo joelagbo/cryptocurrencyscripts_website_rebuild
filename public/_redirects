@@ -1,0 +1,53 @@
+# Cloudflare Pages redirects (301 = permanent)
+
+# Old WordPress image addresses now live under /uploads/
+/wp-content/uploads/* /uploads/:splat 301
+
+# Sitemap: the old custom /sitemap.xml route was removed
+/sitemap.xml /sitemap-index.xml 301
+
+# Old /contact stub
+/contact /contact-us/ 301
+/contact/ /contact-us/ 301
+
+# Merged or renamed tags
+/tag/artificial-inteligence /tag/artificial-intelligence/ 301
+/tag/artificial-inteligence/ /tag/artificial-intelligence/ 301
+/tag/bch /tag/bitcoin-cash/ 301
+/tag/bch/ /tag/bitcoin-cash/ 301
+/tag/bitcoin-l2 /tag/bitcoin-layer-2/ 301
+/tag/bitcoin-l2/ /tag/bitcoin-layer-2/ 301
+/tag/blockchain /tag/blockchain-technology/ 301
+/tag/blockchain/ /tag/blockchain-technology/ 301
+/tag/brc-20-tokens /tag/brc-20/ 301
+/tag/brc-20-tokens/ /tag/brc-20/ 301
+/tag/btc /tag/bitcoin/ 301
+/tag/btc/ /tag/bitcoin/ 301
+/tag/crypto /tag/cryptocurrency/ 301
+/tag/crypto/ /tag/cryptocurrency/ 301
+/tag/crypto-aoirdrops /tag/airdrop/ 301
+/tag/crypto-aoirdrops/ /tag/airdrop/ 301
+/tag/decentralized-autonomous-organization /tag/dao/ 301
+/tag/decentralized-autonomous-organization/ /tag/dao/ 301
+/tag/decentralized-finance /tag/defi/ 301
+/tag/decentralized-finance/ /tag/defi/ 301
+/tag/ethereum-blockchain /tag/ethereum/ 301
+/tag/ethereum-blockchain/ /tag/ethereum/ 301
+/tag/memecoins /tag/memecoin/ 301
+/tag/memecoins/ /tag/memecoin/ 301
+/tag/nervos /tag/nervos-network/ 301
+/tag/nervos/ /tag/nervos-network/ 301
+/tag/non-fungible-tokens /tag/nft/ 301
+/tag/non-fungible-tokens/ /tag/nft/ 301
+/tag/play-to-earn-2 /tag/play-to-earn/ 301
+/tag/play-to-earn-2/ /tag/play-to-earn/ 301
+/tag/slinterlands /tag/splinterlands/ 301
+/tag/slinterlands/ /tag/splinterlands/ 301
+/tag/sui-network /tag/sui-blockchain/ 301
+/tag/sui-network/ /tag/sui-blockchain/ 301
+/tag/telegram-bots /tag/telegram-bot/ 301
+/tag/telegram-bots/ /tag/telegram-bot/ 301
+/tag/ukraine-war /tag/ukraine/ 301
+/tag/ukraine-war/ /tag/ukraine/ 301
+/tag/vr /tag/virtual-reality/ 301
+/tag/vr/ /tag/virtual-reality/ 301

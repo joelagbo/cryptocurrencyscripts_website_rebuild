@@ -47,6 +47,16 @@ npm run import
 npm run images
 ```
 
+### Missing WordPress images
+
+About 55 images from the old WordPress site are no longer on the live site, so the posts that used them fall back to the default image. `scripts/missing-images.json` lists them. To try to get them back from the Wayback Machine, run:
+
+```bash
+npm run images:restore
+```
+
+It saves any file it finds to `public/uploads/` and puts it back into the posts. Files it cannot find stay on the list.
+
 ## Project layout
 
 ```
