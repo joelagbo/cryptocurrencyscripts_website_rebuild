@@ -1,0 +1,21 @@
+---
+import { getCategories } from "../lib/content";
+
+interface Props {
+  active?: string;
+}
+
+const { active } = Astro.props;
+const cats = getCategories()
+  .filter((c) => c.count > 0)
+  .sort((a, b) => b.count - a.count);
+---
+
+<nav class="chips" aria-label="Blog categories">
+  <a class="chip" href="/blog/" aria-current={!active ? "page" : undefined}>All posts</a>
+  {cats.map((c) => (
+    <a class="chip" href={`/category/${c.slug}/`} aria-current={active === c.slug ? "page" : undefined}>
+      {c.name} <span class="chip__count">{c.count}</span>
+    </a>
+  ))}
+</nav>

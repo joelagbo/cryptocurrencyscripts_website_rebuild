@@ -1,6 +1,10 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
+import PostCard from "../components/PostCard.astro";
+import AuthorBox from "../components/AuthorBox.astro";
+import Icon from "../components/Icon.astro";
+import { AUTHOR, LOGO } from "../lib/site";
 import {
   getPosts,
   getPost,
@@ -12,6 +16,9 @@ import {
   relatedPosts,
   decodeEntities,
   plainTitle,
+  prepareContent,
+  readingLabel,
+  titleText,
 } from "../lib/content";
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, SITE_URL } from "../lib/seo";
 
@@ -28,7 +35,11 @@ if (!post) throw new Error("Missing post");
 const cats = post.categories.map((id) => categoryById(id)).filter(Boolean);
 const tags = post.tags.map((id) => tagById(id)).filter(Boolean);
 const { newer, older } = neighbors(post);
-const related = relatedPosts(post);
+const related = relatedPosts(post, 6);
+const body = prepareContent(post.content);
+const showToc = body.headings.length >= 3;
+const updated = post.modified && +new Date(post.modified) - +new Date(post.date) > 86400000 ? post.modified : undefined;
+const shareUrl = encodeURIComponent(`${SITE_URL}/${post.slug}/`);
 const title = post.seoTitle || `${decodeEntities(post.title)} - CryptocurrencyScripts`;
 const description = post.seoDescription || decodeEntities(post.excerptText);
 const headline = plainTitle(post);
@@ -52,44 +63,73 @@ const crumbs = [
 >
   <article class="wrap article">
     <Breadcrumbs items={crumbs} />
-    <p>
+    <p class="article-cats">
       {cats.map((c) => (
-        <a class="cat-link" href={`/category/${c!.slug}/`}>{c!.name}</a>
+        <a class="chip chip--small" href={`/category/${c!.slug}/`}>{c!.name}</a>
       ))}
     </p>
-    <h1 class="page-title" set:html={post.title} />
-    <p class="article-meta">
-      <time datetime={post.date}>{formatDate(post.date)}</time>
-      {post.readingTime && ` · ${post.readingTime}`}
-    </p>
-    {post.featuredImage && <img class="hero-img" src={post.featuredImage} alt={headline} />}
-    <div class="share">
-      <a href={`https://x.com/intent/tweet?url=${encodeURIComponent(`${SITE_URL}/${post.slug}/`)}`} rel="noopener noreferrer">Share on X</a>
-      <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${SITE_URL}/${post.slug}/`)}`} rel="noopener noreferrer">Facebook</a>
-      <a href={`https://www.linkedin.com/shareArticle?mini=true&url=${encodeURIComponent(`${SITE_URL}/${post.slug}/`)}`} rel="noopener noreferrer">LinkedIn</a>
+    <h1 class="page-title article-title">{titleText(post)}</h1>
+    <div class="byline">
+      <img src={LOGO} alt="" width="40" height="40" />
+      <div>
+        <p class="byline__name">By <a href={AUTHOR.url}>{AUTHOR.name}</a></p>
+        <p class="byline__meta">
+          <span>Published <time datetime={post.date}>{formatDate(post.date)}</time></span>
+          {updated && <span>Updated <time datetime={updated}>{formatDate(updated)}</time></span>}
+          <span>{readingLabel(post)}</span>
+        </p>
+      </div>
     </div>
-    <div class="prose" set:html={post.content} />
+    {post.featuredImage && <img class="hero-img" src={post.featuredImage} alt={headline} fetchpriority="high" />}
+    <div class="share" aria-label="Share this article">
+      <span class="share__label">Share</span>
+      <a href={`https://x.com/intent/tweet?url=${shareUrl}`} rel="noopener noreferrer"><Icon name="x" size={14} /> Share on X</a>
+      <a href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`} rel="noopener noreferrer"><Icon name="facebook" size={14} /> Facebook</a>
+      <a href={`https://www.linkedin.com/shareArticle?mini=true&url=${shareUrl}`} rel="noopener noreferrer"><Icon name="linkedin" size={14} /> LinkedIn</a>
+    </div>
+    {showToc && (
+      <nav class="toc" aria-labelledby="toc-title">
+        <details open>
+          <summary id="toc-title">On this page</summary>
+          <ol>
+            {body.headings.map((h) => (
+              <li><a href={`#${h.id}`}>{h.text}</a></li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+    )}
+    <div class="prose" set:html={body.html} />
     {tags.length > 0 && (
-      <p>
+      <p class="article-tags">
+        <span class="share__label">Tags</span>
         {tags.map((t) => (
-          <a class="cat-link" href={`/tag/${t!.slug}/`}>{t!.name}</a>
+          <a class="chip chip--small" href={`/tag/${t!.slug}/`}>{t!.name}</a>
         ))}
       </p>
     )}
-    <div class="neighbors">
-      {older ? <a href={`/${older.slug}/`} rel="prev">← <span set:html={older.title} /></a> : <span />}
-      {newer ? <a href={`/${newer.slug}/`} rel="next"><span set:html={newer.title} /> →</a> : <span />}
-    </div>
-    <aside class="more-posts">
-      <h2>More posts</h2>
-      <ul>
-        {related.map((p) => (
-          <li>
-            <a href={`/${p.slug}/`} set:html={p.title} />
-            <div><time datetime={p.date}>{formatDate(p.date)}</time></div>
-          </li>
-        ))}
-      </ul>
-    </aside>
+    <AuthorBox />
+    {(older || newer) && (
+      <nav class="neighbors" aria-label="More articles">
+        {older ? (
+          <div class="neighbor">
+            <p class="neighbor__label">← Previous article</p>
+            <PostCard post={older} headingLevel="h3" compact />
+          </div>
+        ) : <span />}
+        {newer ? (
+          <div class="neighbor neighbor--next">
+            <p class="neighbor__label">Next article →</p>
+            <PostCard post={newer} headingLevel="h3" compact />
+          </div>
+        ) : <span />}
+      </nav>
+    )}
   </article>
+  <aside class="more-posts wrap">
+    <h2 class="section-title">More posts</h2>
+    <div class="card-grid card-grid--3">
+      {related.map((p) => <PostCard post={p} headingLevel="h3" />)}
+    </div>
+  </aside>
 </Layout>

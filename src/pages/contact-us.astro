@@ -1,25 +1,43 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Icon from "../components/Icon.astro";
+import { CONTACT } from "../lib/site";
 
 const sent = Astro.url.searchParams.get("sent") === "1";
 ---
 
 <Layout title="Contact Us - CryptocurrencyScripts" description="Get in touch with CryptocurrencyScripts for GTM, technical writing, content, and SEO services.">
-  <div class="wrap">
-    <h1 class="page-title">Contact Us</h1>
-    <form class="form" action="https://formsubmit.co/Support@cryptocurrencyscripts.com" method="POST">
-      {sent && <p class="form-success">Thank you. Your message has been sent.</p>}
-      <p>Feel free to reach out to us. We usually reply within one business day.</p>
+  <div class="wrap contact-layout">
+    <div class="contact-intro">
+      <h1 class="page-title page-title--tight">Contact Us</h1>
+      <p class="lead">Feel free to reach out to us. We usually reply within one business day.</p>
+      <ul class="contact-list">
+        <li>
+          <Icon name="telegram" size={22} />
+          <span><span class="contact-list__label">Telegram</span><a href={CONTACT.telegram} rel="noopener noreferrer">{CONTACT.telegramHandle}</a></span>
+        </li>
+        <li>
+          <Icon name="mail" size={22} />
+          <span><span class="contact-list__label">Email</span><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></span>
+        </li>
+        <li>
+          <Icon name="pin" size={22} />
+          <span><span class="contact-list__label">Location</span>Remote</span>
+        </li>
+      </ul>
+    </div>
+    <form class="form contact-form" action="https://formsubmit.co/Support@cryptocurrencyscripts.com" method="POST" data-contact-form>
+      {sent && <p class="form-success" role="status">Thank you. Your message has been sent.</p>}
       <input type="hidden" name="_subject" value="CryptocurrencyScripts contact form" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_next" value="https://cryptocurrencyscripts.com/contact-us/?sent=1" />
       <div class="field">
         <label for="contact-name">Your Name<span class="req">*</span></label>
-        <input id="contact-name" name="name" type="text" placeholder="John Doe" required />
+        <input id="contact-name" name="name" type="text" placeholder="John Doe" autocomplete="name" required />
       </div>
       <div class="field">
         <label for="contact-email">Your Email<span class="req">*</span></label>
-        <input id="contact-email" name="email" type="email" placeholder="john@example.com" required />
+        <input id="contact-email" name="email" type="email" placeholder="john@example.com" autocomplete="email" required />
       </div>
       <div class="field">
         <label for="contact-subject">Subject<span class="req">*</span></label>
@@ -27,10 +45,32 @@ const sent = Astro.url.searchParams.get("sent") === "1";
       </div>
       <div class="field">
         <label for="contact-message">Your Message<span class="req">*</span></label>
-        <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
       </div>
       <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" />
-      <button class="btn btn-lime" type="submit">Send Message</button>
+      <button class="btn btn-primary" type="submit" data-submit>Send Message</button>
+      <p class="form-note" aria-live="polite" data-sending></p>
     </form>
   </div>
 </Layout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("[data-contact-form]");
+  const button = form?.querySelector<HTMLButtonElement>("[data-submit]");
+  const note = form?.querySelector<HTMLElement>("[data-sending]");
+  form?.addEventListener("submit", () => {
+    if (!button) return;
+    button.disabled = true;
+    button.classList.add("is-busy");
+    button.textContent = "Sending…";
+    if (note) note.textContent = "Sending your message. Please wait…";
+  });
+  // If the visitor comes back with the browser's Back button, make the button usable again.
+  window.addEventListener("pageshow", () => {
+    if (!button) return;
+    button.disabled = false;
+    button.classList.remove("is-busy");
+    button.textContent = "Send Message";
+    if (note) note.textContent = "";
+  });
+</script>

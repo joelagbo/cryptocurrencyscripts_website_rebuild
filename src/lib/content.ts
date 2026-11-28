@@ -37,7 +37,7 @@ const posts = postsData as Post[];
 const categories = categoriesData as Category[];
 const tags = tagsData as Tag[];
 
-export const POSTS_PER_PAGE = 4;
+export const POSTS_PER_PAGE = 10;
 export const reservedSlugs = new Set([
   "blog",
   "contact-us",
@@ -67,7 +67,11 @@ export function getCategories(): Category[] {
 }
 
 export function getTags(): Tag[] {
-  return tags;
+  // Counts are worked out from the posts at build time, so a stale "count" in tags.json never matters.
+  return tags.map((t) => ({
+    ...t,
+    count: posts.filter((p) => (p.tags || []).includes(t.id)).length,
+  }));
 }
 
 export function categoryById(id: number) {
@@ -109,12 +113,57 @@ export function plainTitle(post: Post) {
   return decodeEntities(post.seoTitle || post.title).replace(/\s+-\s+CryptocurrencyScripts$/i, "") || decodeEntities(post.title);
 }
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** Readable date, e.g. "28 Nov 2026". */
 export function formatDate(iso: string) {
   const d = new Date(iso);
-  const dd = String(d.getDate()).padStart(2, "0");
-  const mm = String(d.getMonth() + 1).padStart(2, "0");
-  const yyyy = d.getFullYear();
-  return `${dd}/${mm}/${yyyy}`;
+  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+}
+
+/** Plain-text excerpt with HTML codes such as &#8217; turned into real characters. */
+export function excerptOf(post: Post) {
+  return decodeEntities(post.excerptText || post.excerpt || post.seoDescription || "");
+}
+
+/** Plain-text title (no HTML, no entity codes). */
+export function titleText(post: Post) {
+  return decodeEntities(post.title);
+}
+
+/** "5 minutes" -> "5 min read". Falls back to counting the words. */
+export function readingLabel(post: Post) {
+  const m = /(\d+)/.exec(post.readingTime || "");
+  const mins = m ? Number(m[1]) : Math.max(1, Math.round(decodeEntities(post.content).split(/\s+/).length / 200));
+  return `${mins} min read`;
+}
+
+/**
+ * Tidy leftover WordPress markup for display only (posts.json is not changed).
+ * Only removes elements that hold no text at all: empty paragraphs, paragraphs that
+ * contain nothing but <br> or &nbsp;, and empty headings. It also gives every H2 an id
+ * so the table of contents can link to it.
+ */
+export function prepareContent(html: string) {
+  const used = new Set<string>();
+  const headings: { id: string; text: string }[] = [];
+  let out = (html || "")
+    .replace(/<p>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/p>/gi, "")
+    .replace(/<h([1-6])[^>]*>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/h\1>/gi, "")
+    .replace(/\n{3,}/g, "\n\n");
+  out = out.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/gi, (whole, attrs: string, inner: string) => {
+    const text = decodeEntities(inner);
+    if (!text) return whole;
+    const existing = /\sid="([^"]+)"/.exec(attrs);
+    let id = existing ? existing[1] : text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "section";
+    let n = 2;
+    const base = id;
+    while (used.has(id)) id = `${base}-${n++}`;
+    used.add(id);
+    headings.push({ id, text });
+    return existing ? whole : `<h2${attrs} id="${id}">${inner}</h2>`;
+  });
+  return { html: out, headings };
 }
 
 export function paginate<T>(items: T[], page: number, perPage = POSTS_PER_PAGE) {
@@ -130,13 +179,12 @@ export function paginate<T>(items: T[], page: number, perPage = POSTS_PER_PAGE) 
 }
 
 export function relatedPosts(post: Post, limit = 5) {
+  const score = (p: Post) =>
+    p.categories.filter((id) => post.categories.includes(id)).length +
+    2 * (p.tags || []).filter((id) => (post.tags || []).includes(id)).length;
   return getPosts()
     .filter((p) => p.slug !== post.slug)
-    .sort((a, b) => {
-      const aShare = a.categories.filter((id) => post.categories.includes(id)).length;
-      const bShare = b.categories.filter((id) => post.categories.includes(id)).length;
-      return bShare - aShare;
-    })
+    .sort((a, b) => score(b) - score(a))
     .slice(0, limit);
 }
 

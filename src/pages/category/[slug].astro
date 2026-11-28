@@ -1,6 +1,8 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import PostRow from "../../components/PostRow.astro";
+import PostCard from "../../components/PostCard.astro";
+import CategoryChips from "../../components/CategoryChips.astro";
+import SearchForm from "../../components/SearchForm.astro";
 import Pagination from "../../components/Pagination.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import { getCategories, postsByCategory, paginate } from "../../lib/content";
@@ -29,8 +31,14 @@ const next = totalPages > 1 ? pageUrl(`/category/${slug}/2/`) : undefined;
 >
   <div class="wrap">
     <Breadcrumbs items={crumbs} />
-    <h1 class="page-title">{cat.name}</h1>
-    {items.map((post) => <PostRow post={post} />)}
+    <div class="listing-head">
+      <h1 class="page-title">{cat.name}</h1>
+      <SearchForm id="cat-search" />
+    </div>
+    <CategoryChips active={cat.slug} />
+    <div class="card-grid">
+      {items.map((post) => <PostCard post={post} />)}
+    </div>
     <Pagination current={current} totalPages={totalPages} base={`/category/${slug}/`} />
   </div>
 </Layout>

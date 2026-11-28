@@ -1,5 +1,9 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import ClientLogos from "../components/ClientLogos.astro";
+import CaseStudies from "../components/CaseStudies.astro";
+import Icon from "../components/Icon.astro";
+import { AUTHOR, CONTACT, LOGO } from "../lib/site";
 ---
 
 <Layout
@@ -11,10 +15,10 @@ import Layout from "../layouts/Layout.astro";
       <div>
         <h1 class="page-title">About Us</h1>
         <h2 class="display">Trusted by 20+ Projects and 700,000 Readers</h2>
-        <p class="lead">We are CryptocurrencyScripts, a team of independent Web3 and blockchain writers, researchers, Marketers, and analysts.</p>
+        <p class="lead">We are CryptocurrencyScripts, a team of independent Web3 and blockchain writers, researchers, marketers, and analysts.</p>
         <p class="lead">CryptocurrencyScripts specializes in concepts and developments around decentralized technology and helps projects and investors thrive through content and digital marketing.</p>
         <p class="lead">8 years strong, and counting; we are committed to the most interesting sector on the internet.</p>
-        <a class="btn btn-lime" href="/contact-us/">Contact Us ↗</a>
+        <a class="btn btn-primary" href="/contact-us/">Contact Us ↗</a>
       </div>
       <img class="rounded" src="/uploads/2025/11/uptrend.png" alt="" />
     </div>
@@ -29,4 +33,22 @@ import Layout from "../layouts/Layout.astro";
       <img class="rounded" src="/uploads/2025/11/chart-6573688_640.jpg" alt="" />
     </div>
   </section>
+  <section class="section section--tint" id="team">
+    <div class="wrap team">
+      <img class="team-logo" src={LOGO} alt="" width="120" height="120" loading="lazy" />
+      <div>
+        <p class="eyebrow">Who writes our articles</p>
+        <h2 class="section-title">{AUTHOR.name}</h2>
+        <p class="lead">{AUTHOR.bio}</p>
+        <ul class="team-links">
+          <li><a href="/blog/">Read the blog</a></li>
+          <li><a href={CONTACT.newsletter}>Newsletter</a></li>
+          <li><a href={CONTACT.telegram} rel="noopener noreferrer"><Icon name="telegram" size={16} /> {CONTACT.telegramHandle}</a></li>
+          <li><a href={`mailto:${CONTACT.email}`}><Icon name="mail" size={16} /> {CONTACT.email}</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <ClientLogos />
+  <CaseStudies />
 </Layout>

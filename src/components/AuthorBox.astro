@@ -1,0 +1,18 @@
+---
+import { AUTHOR, LOGO, CONTACT } from "../lib/site";
+import Icon from "./Icon.astro";
+---
+
+<section class="author-box" aria-label="About the author">
+  <img src={LOGO} alt="" width="64" height="64" loading="lazy" />
+  <div>
+    <p class="author-box__label">Written by</p>
+    <p class="author-box__name"><a href={AUTHOR.url}>{AUTHOR.name}</a></p>
+    <p>{AUTHOR.bio}</p>
+    <div class="author-box__actions">
+      <a class="btn btn-primary" href={CONTACT.newsletter}>Get the newsletter</a>
+      <a class="btn btn-outline" href="/contact-us/">Work with us</a>
+      <a class="btn btn-outline" href={CONTACT.telegram} rel="noopener noreferrer"><Icon name="telegram" size={16} /> Telegram</a>
+    </div>
+  </div>
+</section>

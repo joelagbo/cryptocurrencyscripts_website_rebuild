@@ -1,6 +1,10 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { getPosts, categoryById, formatDate, decodeEntities } from "../lib/content";
+import Icon from "../components/Icon.astro";
+import PostCard from "../components/PostCard.astro";
+import ClientLogos from "../components/ClientLogos.astro";
+import CaseStudies from "../components/CaseStudies.astro";
+import { getPosts, categoryById } from "../lib/content";
 
 // Latest three articles. Case studies are skipped because they already have their own section above.
 const latest = getPosts()
@@ -11,7 +15,7 @@ const services = [
   {
     n: "1",
     title: "GTM Services",
-    text: "Leverage Expert content and advisory services for your project launch. Niche coverage includes memecoins and Utility projects.",
+    text: "Leverage expert content and advisory services for your project launch. Niche coverage includes memecoins and Utility projects.",
     href: "https://www.fiverr.com/s/7YpwYlE",
     featured: true,
   },
@@ -41,47 +45,13 @@ const services = [
   },
   {
     n: "6",
-    title: "ScriptWriting",
+    title: "Scriptwriting",
     text: "Grow your followers, build your brand voice, and drive more sales with promotional and educational video scripts.",
     href: "https://www.fiverr.com/s/NN5bN1R",
   },
 ];
 
-const logos = [
-  ["coingecko.png", "CoinGecko"],
-  ["movement.png", "Movement"],
-  ["coingape.png", "CoinGape"],
-  ["naoris.png", "Naoris"],
-  ["dexcheck.jpeg", "DexCheck"],
-  ["aigo.jpeg", "Aigo"],
-  ["dailyforex.jpeg", "DailyForex"],
-  ["nervos-1.png", "Nervos"],
-  ["tectum.jpeg", "Tectum"],
-  ["koi.png", "Koi"],
-  ["MEXC.jpg", "MEXC"],
-  ["verus.png", "Verus"],
-];
 
-const cases = [
-  {
-    img: "CSCG.png",
-    title: "Coingecko – Content Writing services",
-    text: "Excerpts from our 3-year log content writing contract with crypto analytics project, Coingecko.",
-    href: "/case-study-our-three-year-content-partnership-with-coingecko/",
-  },
-  {
-    img: "CSML.png",
-    title: "Movement Labs – GTM Technical Writing",
-    text: "How we developed GTM content for Movement Labs’ fundraiser and public launch.",
-    href: "/case-study-our-technical-writing-partnership-with-movement-labs/",
-  },
-  {
-    img: "CSDC-1.png",
-    title: "DexCheck – Digital marketing and Content Writing services",
-    text: "Insights on our year-long involvement with DexCheck as a digital marketing service team.",
-    href: "/case-study-our-two-year-growth-partnership-with-dexcheck-ai/",
-  },
-];
 ---
 
 <Layout
@@ -95,7 +65,7 @@ const cases = [
         <p class="lead">
           Web3 is the new internet. We offer cost-efficient services that help founders and investors navigate the crypto space.
         </p>
-        <a class="btn btn-white" href="#service">Book A Service</a>
+        <a class="btn btn-primary" href="#service">Book A Service</a>
       </div>
         <img class="rounded hide-mobile" src="/uploads/2025/11/Bitcoin-3310-4.jpg" alt="Bitcoin against a city skyline" />
     </div>
@@ -112,7 +82,7 @@ const cases = [
           <li>Content, Marketing, and Advisory services for project teams.</li>
           <li>Protocol Designs, Documentation, and Technical Writing services</li>
         </ul>
-        <a class="btn btn-lime" href="/contact-us/">Contact Us ↗</a>
+        <a class="btn btn-primary" href="/contact-us/">Contact Us ↗</a>
       </div>
     </div>
   </section>
@@ -133,36 +103,27 @@ const cases = [
     </div>
   </section>
 
-  <section class="section" style="background:var(--accent-5)">
+  <section class="section section--tint">
     <div class="wrap quotes">
       <blockquote>
-        <p class="stars">★★★★★</p>
-        <h4>“This team Demonstrates exceptional attention to detail, consistently reliable, and maintains a high level of professionalism in every task.”</h4>
+        <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+        <h3 class="quote-text">“This team demonstrates exceptional attention to detail, consistently reliable, and maintains a high level of professionalism in every task.”</h3>
         <p><strong>Dan L</strong>, Seoul, Korea</p>
       </blockquote>
       <blockquote>
-        <p class="stars">★★★★★</p>
-        <h2 style="font-size:1.25rem">“Hey, great work on this! I learnt quite a lot from this article.”</h2>
+        <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+        <h3 class="quote-text">“Hey, great work on this! I learnt quite a lot from this article.”</h3>
         <p>Vera L, Coingecko</p>
       </blockquote>
       <blockquote>
-        <p class="stars">★★★★★</p>
-        <h2 style="font-size:1.25rem">“Thank you for your work! Incredible team! Humble and honest”</h2>
+        <p class="stars" role="img" aria-label="Rated 5 out of 5">★★★★★</p>
+        <h3 class="quote-text">“Thank you for your work! Incredible team! Humble and honest”</h3>
         <p>Max, CoinLore, UAE</p>
       </blockquote>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2 class="section-head" style="font-size:2rem;margin-bottom:40px">Projects We Have Worked With</h2>
-      <div class="logos">
-        {logos.map(([file, name]) => (
-          <img src={`/uploads/2025/11/${file}`} alt={name} />
-        ))}
-      </div>
-    </div>
-  </section>
+  <ClientLogos />
 
   <section class="section">
     <div class="wrap split">
@@ -172,9 +133,9 @@ const cases = [
           Deciding to dive into the most volatile tech and investment sector is bold. This is true for investors and innovators. We envision an environment where both factions thrive.
         </p>
         <p class="lead">
-          With over 8 years of experience and counting, we operate with a genuine understanding of the industry. We are dedicated to assisting founders and the everyday investor to navigate the crypto and blockchain industry and achieve sustainable goals
+          With over 8 years of experience and counting, we operate with a genuine understanding of the industry. We are dedicated to assisting founders and the everyday investor to navigate the crypto and blockchain industry and achieve sustainable goals.
         </p>
-        <a class="btn btn-lime" href="/about-us/"><strong>Learn More</strong> ↗</a>
+        <a class="btn btn-primary" href="/about-us/"><strong>Learn More</strong> ↗</a>
       </div>
       <img class="rounded hide-mobile" src="/uploads/2025/11/chart-6573688_640.jpg" alt="generate profits with your crypto investment through expert market analytics" />
     </div>
@@ -190,15 +151,15 @@ const cases = [
           </p>
           <hr class="hr" />
           <div class="contact-row">
-            <img src="/uploads/2025/11/tg.png" alt="" width="25" height="25" />
+            <Icon name="telegram" size={22} />
             <a href="https://t.me/Cryptoscriptstg" rel="noopener noreferrer">@Cryptoscriptstg</a>
           </div>
           <div class="contact-row">
-            <span>✉</span>
+            <Icon name="mail" size={22} />
             <a href="mailto:Support@cryptocurrencyscripts.com">Support@cryptocurrencyscripts.com</a>
           </div>
           <div class="contact-row">
-            <span>📍</span>
+            <Icon name="pin" size={22} />
             <span>Remote</span>
           </div>
         </div>
@@ -223,27 +184,12 @@ const cases = [
     </div>
   </section>
 
-  <section class="section" id="clients">
-    <div class="wrap">
-      <h2 class="display section-head">Client <strong>Case studies</strong></h2>
-      <p class="section-sub">Read overviews of how we handled past clients and the results we achieved.</p>
-      <div class="cards-3">
-        {cases.map((c) => (
-          <article class="case">
-            <img src={`/uploads/2025/11/${c.img}`} alt={c.title} />
-            <h2 style="font-size:1.35rem;margin-top:18px"><a href={c.href}><strong>{c.title}</strong></a></h2>
-            <p>{c.text}</p>
-            <a href={c.href}><strong>Learn More ↗</strong></a>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
+  <CaseStudies />
 
   <section class="section about-band" id="about">
     <div class="wrap">
       <h2 class="display">Trusted by 20+ Projects and 700,000 Readers</h2>
-      <p>We are CryptocurrencyScripts, a team of independent Web3 and blockchain writers, researchers, Marketers, and analysts.</p>
+      <p>We are CryptocurrencyScripts, a team of independent Web3 and blockchain writers, researchers, marketers, and analysts.</p>
       <p>CryptocurrencyScripts specializes in concepts and developments around decentralized technology and helps projects and investors thrive through content and digital marketing.</p>
       <p>8 years strong, and counting; we are committed to the most interesting sector on the internet.</p>
     </div>
@@ -253,26 +199,10 @@ const cases = [
     <div class="wrap">
       <h2 class="display section-head">Latest from our blog</h2>
       <p class="section-sub">Read the latest publications on our thought leadership blog.</p>
-      <div class="blog-tease blog-tease-3">
-        {latest.map((post) => (
-          <article>
-            <a href={`/${post.slug}/`}>
-              {post.featuredImage ? (
-                <img class="rounded" src={post.featuredImage} alt={decodeEntities(post.title)} loading="lazy" decoding="async" />
-              ) : (
-                <div class="rounded" style="aspect-ratio:4/3;background:var(--accent-5)"></div>
-              )}
-            </a>
-            <p class="lead" style="font-weight:600"><a href={`/${post.slug}/`}>{decodeEntities(post.title)}</a></p>
-            <hr class="hr" />
-            <div class="meta-row">
-              <a href={`/${post.slug}/`}><strong>Continue Reading</strong> ↗</a>
-              <time datetime={post.date}>{formatDate(post.date)}</time>
-            </div>
-          </article>
-        ))}
+      <div class="card-grid card-grid--3">
+        {latest.map((post) => <PostCard post={post} headingLevel="h3" />)}
       </div>
-      <p style="margin-top:32px"><a class="btn btn-lime" href="/blog/">See all posts ↗</a></p>
+      <p class="center-actions"><a class="btn btn-primary" href="/blog/">See all posts ↗</a></p>
     </div>
   </section>
 </Layout>

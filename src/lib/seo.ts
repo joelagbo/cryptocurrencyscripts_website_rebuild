@@ -1,3 +1,4 @@
+import { AUTHOR } from "./site";
 import { getPosts, decodeEntities, type Post } from "./content";
 
 export const SITE_URL = "https://cryptocurrencyscripts.com";
@@ -68,11 +69,10 @@ export function articleJsonLd(post: Post, title: string, description: string) {
     dateModified: post.modified || post.date,
     mainEntityOfPage: `${SITE_URL}/${post.slug}/`,
     image: post.featuredImage ? [absoluteUrl(post.featuredImage)] : undefined,
-    author: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: SITE_URL,
-    },
+    author:
+      AUTHOR.type === "Person"
+        ? { "@type": "Person", name: AUTHOR.name, url: `${SITE_URL}${AUTHOR.url}` }
+        : { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
     publisher: { "@id": `${SITE_URL}/#organization` },
     inLanguage: "en-US",
   };

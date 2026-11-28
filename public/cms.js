@@ -3,6 +3,7 @@ const DEFAULTS = {
   repo: "cryptocurrencyscripts_website_rebuild",
   branch: "main",
   postsPath: "src/data/posts.json",
+  tagsPath: "src/data/tags.json",
 };
 
 const reserved = new Set(["blog", "contact-us", "about-us", "contact", "category", "tag", "search", "admin", "cms", "sitemap"]);
@@ -14,6 +15,10 @@ const state = {
   posts: [],
   postsSha: "",
   categories: [],
+  tags: [],
+  tagsSha: "",
+  tagsTrailingNewline: false,
+  editTags: [],
   editingSlug: null,
   quill: null,
 };
@@ -178,6 +183,100 @@ function fillCategories(selected = []) {
     .join("");
 }
 
+/* ---------- Tags ---------- */
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
+}
+
+function tagLabel(name) {
+  return strip(name).replace(/\s+/g, " ").trim();
+}
+
+function findTag(name) {
+  const label = tagLabel(name).toLowerCase();
+  const slug = slugify(label);
+  return state.tags.find((t) => tagLabel(t.name).toLowerCase() === label || t.slug === slug);
+}
+
+function fillTagSuggestions() {
+  const chosen = new Set(state.editTags.map((t) => t.slug));
+  $("tag-suggestions").innerHTML = [...state.tags]
+    .filter((t) => !chosen.has(t.slug))
+    .sort((a, b) => tagLabel(a.name).localeCompare(tagLabel(b.name)))
+    .map((t) => `<option value="${escapeHtml(tagLabel(t.name))}"></option>`)
+    .join("");
+}
+
+function renderTags() {
+  $("tag-chips").innerHTML = state.editTags
+    .map(
+      (t, i) =>
+        `<li class="cms-tag${t.id ? "" : " new"}">${escapeHtml(tagLabel(t.name))}${t.id ? "" : " <small>(new)</small>"}` +
+        `<button type="button" data-remove-tag="${i}" aria-label="Remove tag ${escapeHtml(tagLabel(t.name))}">×</button></li>`
+    )
+    .join("");
+  fillTagSuggestions();
+}
+
+function addTag(raw) {
+  const name = tagLabel(raw || "");
+  if (!name) return;
+  const existing = findTag(name);
+  const entry = existing
+    ? { id: existing.id, slug: existing.slug, name: existing.name }
+    : { id: null, slug: slugify(name), name };
+  if (!entry.slug) return setStatus(`“${name}” needs at least one letter or number.`, "err");
+  if (state.editTags.some((t) => t.slug === entry.slug)) return;
+  state.editTags.push(entry);
+  renderTags();
+}
+
+function fillTags(ids = []) {
+  state.editTags = ids.map((id) => {
+    const t = state.tags.find((x) => x.id === id);
+    return t ? { id: t.id, slug: t.slug, name: t.name } : { id, slug: `tag-${id}`, name: `Tag ${id}` };
+  });
+  $("tag-input").value = "";
+  renderTags();
+}
+
+/** Gives new tags an id (saved later in tags.json) and returns the tag ids for the post. */
+function resolveTagIds() {
+  const pending = $("tag-input").value;
+  if (pending.trim()) {
+    addTag(pending);
+    $("tag-input").value = "";
+  }
+  let nextId = Math.max(0, ...state.tags.map((t) => t.id || 0)) + 1;
+  return state.editTags.map((t) => {
+    if (t.id) return t.id;
+    const again = findTag(t.name);
+    if (again) return again.id;
+    const created = { id: nextId++, slug: t.slug, name: t.name, count: 0 };
+    state.tags.push(created);
+    t.id = created.id;
+    return created.id;
+  });
+}
+
+/** Recounts how many posts use each tag and commits tags.json if anything changed. */
+async function saveTagsIfChanged(message) {
+  const before = JSON.stringify(state.tags.map(({ id, count }) => [id, count]));
+  state.tags = state.tags.map((t) => ({
+    id: t.id,
+    slug: t.slug,
+    name: t.name,
+    count: state.posts.filter((p) => (p.tags || []).includes(t.id)).length,
+  }));
+  const after = JSON.stringify(state.tags.map(({ id, count }) => [id, count]));
+  if (before === after && !state.tagsDirty) return;
+  const json = JSON.stringify(state.tags, null, 2) + (state.tagsTrailingNewline ? "\n" : "");
+  const result = await putFile(DEFAULTS.tagsPath, encode(json), message, state.tagsSha || undefined);
+  state.tagsSha = result.content.sha;
+  state.tagsDirty = false;
+}
+
 function selectedCategories() {
   return [...$("categories").querySelectorAll("input:checked")].map((el) => Number(el.value));
 }
@@ -194,6 +293,7 @@ function openEditor(post) {
   $("seoDescription").value = post ? post.seoDescription || "" : "";
   $("featuredImage").value = post ? post.featuredImage || "" : "";
   fillCategories(post ? post.categories || [] : []);
+  fillTags(post ? post.tags || [] : []);
   state.quill.root.innerHTML = post ? post.content || "" : "";
   show("editor");
   setStatus("");
@@ -221,7 +321,7 @@ function collectPost(existing) {
     excerptText,
     content,
     categories: selectedCategories(),
-    tags: existing?.tags || [],
+    tags: resolveTagIds(),
     featuredImage: $("featuredImage").value.trim(),
     seoTitle: $("seoTitle").value.trim() || `${title} - CryptocurrencyScripts`,
     seoDescription: $("seoDescription").value.trim() || excerptText,
@@ -245,6 +345,16 @@ async function loadFromGitHub() {
     state.categories = JSON.parse(decode(catsFile.content));
   } catch {
     state.categories = [];
+  }
+  try {
+    const tagsFile = await getFile(DEFAULTS.tagsPath);
+    const text = decode(tagsFile.content);
+    state.tagsSha = tagsFile.sha;
+    state.tagsTrailingNewline = text.endsWith("\n");
+    state.tags = JSON.parse(text);
+  } catch {
+    state.tags = [];
+    state.tagsSha = "";
   }
   renderList($("search").value);
   show("list");
@@ -316,6 +426,7 @@ $("post-rows").addEventListener("click", async (event) => {
       setStatus("Deleting…");
       state.posts = state.posts.filter((p) => p.slug !== del);
       await savePosts(`Delete post: ${post.slug}`);
+      await saveTagsIfChanged(`Update tag counts after deleting: ${post.slug}`);
       renderList($("search").value);
       setStatus("Deleted. Cloudflare Pages will rebuild shortly.");
     } catch (err) {
@@ -327,13 +438,17 @@ $("post-rows").addEventListener("click", async (event) => {
 $("save-post").addEventListener("click", async () => {
   try {
     const existing = state.editingSlug ? state.posts.find((p) => p.slug === state.editingSlug) : null;
+    const tagCountBefore = state.tags.length;
     const next = collectPost(existing);
+    if (state.tags.length > tagCountBefore) state.tagsDirty = true;
     if (state.editingSlug) {
       state.posts = state.posts.map((p) => (p.slug === state.editingSlug ? next : p));
     } else {
       state.posts.unshift(next);
     }
     setStatus("Saving to GitHub…");
+    // Tags first, so a new tag already exists in tags.json when the post that uses it is published.
+    await saveTagsIfChanged(`Update tags for post: ${next.slug}`);
     await savePosts(`${existing ? "Update" : "Add"} post: ${next.slug}`);
     state.editingSlug = next.slug;
     renderList($("search").value);
@@ -342,6 +457,34 @@ $("save-post").addEventListener("click", async () => {
   } catch (err) {
     setStatus(err.message, "err");
   }
+});
+
+$("tag-input").addEventListener("keydown", (event) => {
+  if (event.key === "Enter" || event.key === ",") {
+    event.preventDefault();
+    addTag($("tag-input").value);
+    $("tag-input").value = "";
+  } else if (event.key === "Backspace" && !$("tag-input").value && state.editTags.length) {
+    state.editTags.pop();
+    renderTags();
+  }
+});
+$("tag-input").addEventListener("change", () => {
+  // Picking a suggestion from the list adds it straight away.
+  const value = $("tag-input").value;
+  if (findTag(value)) {
+    addTag(value);
+    $("tag-input").value = "";
+  }
+});
+$("tag-chips").addEventListener("click", (event) => {
+  const i = event.target.closest("[data-remove-tag]")?.dataset.removeTag;
+  if (i === undefined) return;
+  state.editTags.splice(Number(i), 1);
+  renderTags();
+});
+$("tag-box").addEventListener("click", (event) => {
+  if (event.target === $("tag-box")) $("tag-input").focus();
 });
 
 $("featured-file").addEventListener("change", async (event) => {

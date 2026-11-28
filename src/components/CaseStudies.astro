@@ -1,0 +1,42 @@
+---
+
+const cases = [
+  {
+    img: "CSCG.png",
+    title: "Coingecko – Content Writing services",
+    text: "Excerpts from our 3-year long content writing contract with crypto analytics project, Coingecko.",
+    href: "/case-study-our-three-year-content-partnership-with-coingecko/",
+  },
+  {
+    img: "CSML.png",
+    title: "Movement Labs – GTM Technical Writing",
+    text: "How we developed GTM content for Movement Labs’ fundraiser and public launch.",
+    href: "/case-study-our-technical-writing-partnership-with-movement-labs/",
+  },
+  {
+    img: "CSDC-1.png",
+    title: "DexCheck – Digital marketing and Content Writing services",
+    text: "Insights on our year-long involvement with DexCheck as a digital marketing service team.",
+    href: "/case-study-our-two-year-growth-partnership-with-dexcheck-ai/",
+  },
+];
+---
+
+<section class="section section--tint" id="clients">
+  <div class="wrap">
+    <h2 class="display section-head">Client <strong>Case studies</strong></h2>
+    <p class="section-sub">Read overviews of how we handled past clients and the results we achieved.</p>
+    <div class="cards-3">
+      {cases.map((c) => (
+        <article class="case">
+          <img src={`/uploads/2025/11/${c.img}`} alt={c.title} loading="lazy" decoding="async" />
+          <div class="case-body">
+            <h3 class="case-title"><a href={c.href}>{c.title}</a></h3>
+            <p>{c.text}</p>
+            <a class="text-link" href={c.href}>Learn More ↗</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
