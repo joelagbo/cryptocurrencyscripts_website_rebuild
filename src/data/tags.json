@@ -201,7 +201,7 @@
     "id": 19,
     "slug": "cryptocurrency",
     "name": "cryptocurrency",
-    "count": 91
+    "count": 92
   },
   {
     "id": 30,
@@ -711,6 +711,36 @@
     "id": 139,
     "slug": "zksync",
     "name": "zksync",
+    "count": 1
+  },
+  {
+    "id": 196,
+    "slug": "business",
+    "name": "business",
+    "count": 1
+  },
+  {
+    "id": 197,
+    "slug": "correspond",
+    "name": "correspond",
+    "count": 1
+  },
+  {
+    "id": 198,
+    "slug": "scheduling",
+    "name": "scheduling",
+    "count": 1
+  },
+  {
+    "id": 199,
+    "slug": "paid-groups",
+    "name": "paid groups",
+    "count": 1
+  },
+  {
+    "id": 200,
+    "slug": "education",
+    "name": "education",
     "count": 1
   }
 ]
