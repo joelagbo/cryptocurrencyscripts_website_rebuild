@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import PostCard from "../../components/PostCard.astro";
 import CategoryChips from "../../components/CategoryChips.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { getTags, postsByTag } from "../../lib/content";
+import { getTags, postsByTag, tagDescription } from "../../lib/content";
 import { breadcrumbJsonLd } from "../../lib/seo";
 
 export function getStaticPaths() {
@@ -23,8 +23,8 @@ const crumbs = [
 ---
 
 <Layout
-  title={`${tag.name} Archives - CryptocurrencyScripts`}
-  description={`Articles tagged ${tag.name} on CryptocurrencyScripts.`}
+  title={`${tag.name.charAt(0).toUpperCase()}${tag.name.slice(1)} Articles | CryptocurrencyScripts`}
+  description={tagDescription(tag.name, posts)}
   robots={thin ? "noindex, follow" : undefined}
   jsonLd={[breadcrumbJsonLd(crumbs)]}
 >

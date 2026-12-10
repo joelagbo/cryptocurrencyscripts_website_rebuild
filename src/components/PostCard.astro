@@ -1,6 +1,7 @@
 ---
 import { categoryById, formatDate, excerptOf, titleText, readingLabel, type Post } from "../lib/content";
 import { LOGO } from "../lib/site";
+import { imageSize } from "../lib/imagesize";
 
 interface Props {
   post: Post;
@@ -12,6 +13,7 @@ const { post, headingLevel = "h2", compact = false } = Astro.props;
 const cat = post.categories.map((id) => categoryById(id)).find(Boolean);
 const title = titleText(post);
 const Heading = headingLevel;
+const size = imageSize(post.featuredImage);
 ---
 
 <article class:list={["post-card", compact && "post-card--compact"]} data-search={`${title} ${excerptOf(post)}`.toLowerCase()}>
@@ -23,7 +25,7 @@ const Heading = headingLevel;
     style={post.featuredImage ? `--card-bg: url("${post.featuredImage.replace(/"/g, "%22")}")` : undefined}
   >
     {post.featuredImage ? (
-      <img src={post.featuredImage} alt="" loading="lazy" decoding="async" />
+      <img src={post.featuredImage} alt="" width={size?.width} height={size?.height} loading="lazy" decoding="async" />
     ) : (
       <span class="post-card__fallback">
         <img src={LOGO} alt="" width="56" height="56" loading="lazy" />

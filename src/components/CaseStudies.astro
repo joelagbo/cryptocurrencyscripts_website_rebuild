@@ -1,4 +1,5 @@
 ---
+import { imageSize } from "../lib/imagesize";
 
 const cases = [
   {
@@ -29,7 +30,7 @@ const cases = [
     <div class="cards-3">
       {cases.map((c) => (
         <article class="case">
-          <img src={`/uploads/2025/11/${c.img}`} alt={c.title} loading="lazy" decoding="async" />
+          <img src={`/uploads/2025/11/${c.img}`} alt={c.title} width={imageSize(`/uploads/2025/11/${c.img}`)?.width} height={imageSize(`/uploads/2025/11/${c.img}`)?.height} loading="lazy" decoding="async" />
           <div class="case-body">
             <h3 class="case-title"><a href={c.href}>{c.title}</a></h3>
             <p>{c.text}</p>

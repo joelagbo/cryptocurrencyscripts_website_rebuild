@@ -1128,6 +1128,7 @@ p {
 
 /* Links that sit inside sentences are underlined so they are easy to spot. */
 .lead a,
+.section-sub a,
 .prose a,
 .inline-link,
 .form p a,

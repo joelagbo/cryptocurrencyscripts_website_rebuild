@@ -5,7 +5,7 @@ import CategoryChips from "../../../components/CategoryChips.astro";
 import SearchForm from "../../../components/SearchForm.astro";
 import Pagination from "../../../components/Pagination.astro";
 import Breadcrumbs from "../../../components/Breadcrumbs.astro";
-import { getCategories, postsByCategory, paginate, POSTS_PER_PAGE } from "../../../lib/content";
+import { getCategories, postsByCategory, paginate, POSTS_PER_PAGE, categoryDescription } from "../../../lib/content";
 import { pageUrl } from "../../../lib/seo";
 
 export function getStaticPaths() {
@@ -34,8 +34,8 @@ const next = current < totalPages ? pageUrl(`/category/${slug}/${pageNum + 1}/`)
 ---
 
 <Layout
-  title={`${cat.name} - Page ${pageNum} - CryptocurrencyScripts`}
-  description={`Articles in ${cat.name} from CryptocurrencyScripts.`}
+  title={`${cat.name} Articles, Page ${pageNum} | CryptocurrencyScripts`}
+  description={categoryDescription(cat.slug, cat.name)}
   robots="noindex, follow"
   prev={prev}
   next={next}

@@ -1,4 +1,6 @@
 ---
+import { imageSize } from "../lib/imagesize";
+
 interface Props {
   heading?: string;
 }
@@ -27,7 +29,7 @@ const logos = [
     <ul class="logos">
       {logos.map(([file, name]) => (
         <li class="logo-tile">
-          <img src={`/uploads/2025/11/${file}`} alt={name} loading="lazy" decoding="async" />
+          <img src={`/uploads/2025/11/${file}`} alt={name} width={imageSize(`/uploads/2025/11/${file}`)?.width} height={imageSize(`/uploads/2025/11/${file}`)?.height} loading="lazy" decoding="async" />
         </li>
       ))}
     </ul>
