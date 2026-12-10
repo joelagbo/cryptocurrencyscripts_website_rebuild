@@ -5,6 +5,7 @@ import PostCard from "../components/PostCard.astro";
 import AuthorBox from "../components/AuthorBox.astro";
 import Icon from "../components/Icon.astro";
 import { AUTHOR, LOGO } from "../lib/site";
+import { imageSize } from "../lib/imagesize";
 import {
   getPosts,
   getPost,
@@ -36,19 +37,21 @@ const cats = post.categories.map((id) => categoryById(id)).filter(Boolean);
 const tags = post.tags.map((id) => tagById(id)).filter(Boolean);
 const { newer, older } = neighbors(post);
 const related = relatedPosts(post, 6);
-const body = prepareContent(post.content);
+const body = prepareContent(post.content, decodeEntities(post.title));
 const showToc = body.headings.length >= 3;
 const updated = post.modified && +new Date(post.modified) - +new Date(post.date) > 86400000 ? post.modified : undefined;
 const shareUrl = encodeURIComponent(`${SITE_URL}/${post.slug}/`);
-const title = post.seoTitle || `${decodeEntities(post.title)} - CryptocurrencyScripts`;
-const description = post.seoDescription || decodeEntities(post.excerptText);
 const headline = plainTitle(post);
+// Keep titles short enough for Google to show in full (about 60 characters): add the brand only when it fits.
+const title = `${headline} | CryptocurrencyScripts`.length <= 65 ? `${headline} | CryptocurrencyScripts` : headline;
+const description = post.seoDescription || decodeEntities(post.excerptText);
 const faq = faqJsonLd(post.content);
+const heroSize = imageSize(post.featuredImage);
 const crumbs = [
   { name: "Home", href: "/" },
   { name: "Blog", href: "/blog/" },
   ...(cats[0] ? [{ name: cats[0]!.name, href: `/category/${cats[0]!.slug}/` }] : []),
-  { name: headline, href: `/${post.slug}/` },
+  { name: titleText(post), href: `/${post.slug}/` },
 ];
 ---
 
@@ -80,7 +83,7 @@ const crumbs = [
         </p>
       </div>
     </div>
-    {post.featuredImage && <img class="hero-img" src={post.featuredImage} alt={headline} fetchpriority="high" />}
+    {post.featuredImage && <img class="hero-img" src={post.featuredImage} alt={headline} width={heroSize?.width} height={heroSize?.height} fetchpriority="high" decoding="async" />}
     <div class="share" aria-label="Share this article">
       <span class="share__label">Share</span>
       <a href={`https://x.com/intent/tweet?url=${shareUrl}`} rel="noopener noreferrer"><Icon name="x" size={14} /> Share on X</a>

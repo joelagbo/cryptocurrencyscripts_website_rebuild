@@ -5,7 +5,7 @@ import CategoryChips from "../../components/CategoryChips.astro";
 import SearchForm from "../../components/SearchForm.astro";
 import Pagination from "../../components/Pagination.astro";
 import Breadcrumbs from "../../components/Breadcrumbs.astro";
-import { getCategories, postsByCategory, paginate } from "../../lib/content";
+import { getCategories, postsByCategory, paginate, categoryDescription } from "../../lib/content";
 import { breadcrumbJsonLd, pageUrl } from "../../lib/seo";
 
 export function getStaticPaths() {
@@ -24,8 +24,8 @@ const next = totalPages > 1 ? pageUrl(`/category/${slug}/2/`) : undefined;
 ---
 
 <Layout
-  title={`${cat.name} Archives - CryptocurrencyScripts`}
-  description={`Articles in ${cat.name} from CryptocurrencyScripts.`}
+  title={`${cat.name} Articles | CryptocurrencyScripts`}
+  description={categoryDescription(cat.slug, cat.name)}
   next={next}
   jsonLd={[breadcrumbJsonLd(crumbs)]}
 >

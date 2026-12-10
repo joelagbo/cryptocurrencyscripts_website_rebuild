@@ -1,6 +1,7 @@
 import postsData from "../data/posts.json";
 import categoriesData from "../data/categories.json";
 import tagsData from "../data/tags.json";
+import { imageSize } from "./imagesize";
 
 export interface Post {
   id: number;
@@ -144,13 +145,64 @@ export function readingLabel(post: Post) {
  * contain nothing but <br> or &nbsp;, and empty headings. It also gives every H2 an id
  * so the table of contents can link to it.
  */
-export function prepareContent(html: string) {
+function escapeAttr(value: string) {
+  return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+/**
+ * Image clean-up for search engines and page speed (display only; posts.json is unchanged):
+ * - an image with an empty alt gets the nearest heading above it (or the article title) as its alt text;
+ * - local images get width and height, so the page does not jump while they load;
+ * - every image after the first is lazy-loaded.
+ */
+function prepareImages(html: string, fallbackAlt: string) {
+  let lastHeading = "";
+  let count = 0;
+  return html.replace(/<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>|<img\b([^>]*?)\/?>/gi, (whole, heading: string | undefined, attrs: string | undefined) => {
+    if (heading !== undefined) {
+      lastHeading = decodeEntities(heading);
+      return whole;
+    }
+    let a = attrs || "";
+    count++;
+    const src = /\ssrc="([^"]*)"/i.exec(a)?.[1];
+    const altMatch = /\salt="([^"]*)"/i.exec(a);
+    const alt = altMatch ? decodeEntities(altMatch[1]) : "";
+    const betterAlt = alt || lastHeading || fallbackAlt;
+    if (altMatch) a = a.replace(altMatch[0], ` alt="${escapeAttr(betterAlt)}"`);
+    else a += ` alt="${escapeAttr(betterAlt)}"`;
+    const hasW = /\swidth="\d+"/i.test(a);
+    const hasH = /\sheight="\d+"/i.test(a);
+    if (!hasW || !hasH) {
+      const size = imageSize(src);
+      if (size && size.width && size.height) {
+        if (!hasW && !hasH) a += ` width="${size.width}" height="${size.height}"`;
+        else if (hasW) {
+          const w = Number(/\swidth="(\d+)"/i.exec(a)![1]);
+          a += ` height="${Math.round((w * size.height) / size.width)}"`;
+        } else {
+          const h = Number(/\sheight="(\d+)"/i.exec(a)![1]);
+          a += ` width="${Math.round((h * size.width) / size.height)}"`;
+        }
+      }
+    }
+    if (count > 1 && !/\sloading=/i.test(a)) a += ` loading="lazy"`;
+    if (!/\sdecoding=/i.test(a)) a += ` decoding="async"`;
+    return `<img${a} />`;
+  });
+}
+
+export function prepareContent(html: string, title = "") {
   const used = new Set<string>();
   const headings: { id: string; text: string }[] = [];
   let out = (html || "")
     .replace(/<p>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/p>/gi, "")
     .replace(/<h([1-6])[^>]*>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/h\1>/gi, "")
+    // The page title is the only H1; headings written as H1 inside an article become H2.
+    .replace(/<h1(\s[^>]*)?>/gi, (_m, attrs = "") => `<h2${attrs}>`)
+    .replace(/<\/h1>/gi, "</h2>")
     .replace(/\n{3,}/g, "\n\n");
+  out = prepareImages(out, title);
   out = out.replace(/<h2([^>]*)>([\s\S]*?)<\/h2>/gi, (whole, attrs: string, inner: string) => {
     const text = decodeEntities(inner);
     if (!text) return whole;
@@ -195,4 +247,29 @@ export function neighbors(post: Post) {
     newer: i > 0 ? all[i - 1] : undefined,
     older: i >= 0 && i < all.length - 1 ? all[i + 1] : undefined,
   };
+}
+
+/** Search-result descriptions for category pages (keyed by the category URL slug). */
+export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  "case-studies": "Client case studies from CryptocurrencyScripts: how we handled content, technical writing and growth work for CoinGecko, Movement Labs and DexCheck.",
+  "educational-contents": "Crypto guides and explainers from CryptocurrencyScripts: arbitrage, airdrops, on-chain analysis, pump and dumps, Bitcoin layer-2s and more.",
+  "uncategorized": "Free flow posts from CryptocurrencyScripts: Snack Talk market chats, yearly reviews, annual reports and personal takes on the crypto market.",
+  "official-announcements": "Official announcements from CryptocurrencyScripts, including our annual reports and updates to our Medium publication.",
+  "opinion-corner": "Opinion pieces from CryptocurrencyScripts on memecoins, DAOs, ETFs, CBDCs, AI and the debates shaping the crypto market.",
+  "promotional-contents": "Project spotlights from CryptocurrencyScripts on crypto tokens, tools and platforms, including DexCheck, Nervos, Tectum and CoinLore."
+};
+
+export function categoryDescription(slug: string, name: string) {
+  return CATEGORY_DESCRIPTIONS[slug] || `Articles in ${name} from CryptocurrencyScripts.`;
+}
+
+/** Description for a tag page, built from the newest article titles in that tag. */
+export function tagDescription(name: string, items: Post[]) {
+  const n = items.length;
+  const lead = `${n} CryptocurrencyScripts article${n === 1 ? "" : "s"} about ${name}`;
+  const titles = items.slice(0, 2).map((p) => `“${decodeEntities(p.title).replace(/[.!]+$/, "")}”`);
+  let text = titles.length ? `${lead}, including ${titles.join(" and ")}.` : `${lead}.`;
+  if (text.length > 160) text = titles.length ? `${lead}, including ${titles[0]}.` : text;
+  if (text.length > 160) text = `${lead}.`;
+  return text;
 }

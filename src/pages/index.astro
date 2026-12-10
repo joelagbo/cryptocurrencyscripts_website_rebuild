@@ -11,6 +11,19 @@ const latest = getPosts()
   .filter((post) => !post.categories.some((id) => categoryById(id)?.slug === "case-studies"))
   .slice(0, 3);
 
+// Evergreen crypto guides linked from the homepage (the page Google crawls most), so they are found and crawled sooner.
+const guideSlugs = [
+  "what-is-a-stop-limit-order",
+  "liquidity-pool-what-is-it",
+  "tokenomics-in-cryptocurrency-a-crash-course",
+  "defi-for-noobs",
+  "what-is-pump-and-dump-in-crypto-and-how-does-it-work",
+  "how-to-dca-dollar-cost-averaging-like-a-pro",
+];
+const guides = guideSlugs
+  .map((slug) => getPosts().find((p) => p.slug === slug))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p) && !latest.some((l) => l.slug === p!.slug));
+
 const services = [
   {
     n: "1",
@@ -67,13 +80,13 @@ const services = [
         </p>
         <a class="btn btn-primary" href="#service">Book A Service</a>
       </div>
-        <img class="rounded hide-mobile" src="/uploads/2025/11/Bitcoin-3310-4.jpg" alt="Bitcoin against a city skyline" />
+        <img class="rounded hide-mobile" src="/uploads/2025/11/Bitcoin-3310-4.jpg" alt="Bitcoin against a city skyline" width="1280" height="720" decoding="async" />
     </div>
   </section>
 
   <section class="section">
     <div class="wrap split">
-      <img class="rounded" src="/uploads/2025/11/uptrend.png" alt="Upward crypto market trend" />
+      <img class="rounded" src="/uploads/2025/11/uptrend.png" alt="Upward crypto market trend" width="640" height="426" decoding="async" />
       <div>
         <h2 class="display">Your Reliable Web3 Assistant</h2>
         <p class="lead">Grow your project and investment with our expert services tailored for you.</p>
@@ -137,7 +150,7 @@ const services = [
         </p>
         <a class="btn btn-primary" href="/about-us/"><strong>Learn More</strong> ↗</a>
       </div>
-      <img class="rounded hide-mobile" src="/uploads/2025/11/chart-6573688_640.jpg" alt="generate profits with your crypto investment through expert market analytics" />
+      <img class="rounded hide-mobile" src="/uploads/2025/11/chart-6573688_640.jpg" alt="Crypto market chart with a rising green arrow" width="640" height="494" loading="lazy" decoding="async" />
     </div>
   </section>
 
@@ -164,7 +177,7 @@ const services = [
           </div>
         </div>
         <div class="why-media">
-          <img src="/uploads/2025/11/stock-exchange-7044787_640.jpg" alt="Trading floor" />
+          <img src="/uploads/2025/11/stock-exchange-7044787_640.jpg" alt="Trading floor" width="640" height="239" loading="lazy" decoding="async" />
           <div class="why-stats stats">
             <div>
               <p class="stat-num">700K</p>
@@ -194,6 +207,18 @@ const services = [
       <p>8 years strong, and counting; we are committed to the most interesting sector on the internet.</p>
     </div>
   </section>
+
+  {guides.length > 0 && (
+    <section class="section section--tint" id="guides">
+      <div class="wrap">
+        <h2 class="display section-head">Crypto guides to start with</h2>
+        <p class="section-sub">Plain-English explainers on trading, DeFi and tokenomics from our <a href="/category/educational-contents/">education library</a>.</p>
+        <div class="card-grid card-grid--3">
+          {guides.map((post) => <PostCard post={post} headingLevel="h3" compact />)}
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="section">
     <div class="wrap">
