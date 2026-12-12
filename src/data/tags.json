@@ -135,7 +135,7 @@
     "id": 36,
     "slug": "blockchain-technology",
     "name": "blockchain technology",
-    "count": 82
+    "count": 83
   },
   {
     "id": 163,
@@ -759,6 +759,36 @@
     "id": 203,
     "slug": "crypto-dao",
     "name": "crypto dao",
+    "count": 1
+  },
+  {
+    "id": 204,
+    "slug": "crypto-ama",
+    "name": "crypto ama",
+    "count": 1
+  },
+  {
+    "id": 205,
+    "slug": "x-spaces-ama",
+    "name": "X spaces AMA",
+    "count": 1
+  },
+  {
+    "id": 206,
+    "slug": "ama-questions-crypto",
+    "name": "AMA questions crypto",
+    "count": 1
+  },
+  {
+    "id": 207,
+    "slug": "crypto",
+    "name": "crypto",
+    "count": 1
+  },
+  {
+    "id": 208,
+    "slug": "telegram-ama",
+    "name": "Telegram AMA",
     "count": 1
   }
 ]
