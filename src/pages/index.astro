@@ -3,13 +3,10 @@ import Layout from "../layouts/Layout.astro";
 import Icon from "../components/Icon.astro";
 import PostCard from "../components/PostCard.astro";
 import ClientLogos from "../components/ClientLogos.astro";
-import CaseStudies from "../components/CaseStudies.astro";
-import { getPosts, categoryById } from "../lib/content";
+import { getPosts } from "../lib/content";
 
-// Latest three articles. Case studies are skipped because they already have their own section above.
-const latest = getPosts()
-  .filter((post) => !post.categories.some((id) => categoryById(id)?.slug === "case-studies"))
-  .slice(0, 3);
+// Latest three articles.
+const latest = getPosts().slice(0, 3);
 
 // Evergreen crypto guides linked from the homepage (the page Google crawls most), so they are found and crawled sooner.
 const guideSlugs = [
@@ -196,8 +193,6 @@ const services = [
       </div>
     </div>
   </section>
-
-  <CaseStudies />
 
   <section class="section about-band" id="about">
     <div class="wrap">

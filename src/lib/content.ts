@@ -251,7 +251,6 @@ export function neighbors(post: Post) {
 
 /** Search-result descriptions for category pages (keyed by the category URL slug). */
 export const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  "case-studies": "Client case studies from CryptocurrencyScripts: how we handled content, technical writing and growth work for CoinGecko, Movement Labs and DexCheck.",
   "educational-contents": "Crypto guides and explainers from CryptocurrencyScripts: arbitrage, airdrops, on-chain analysis, pump and dumps, Bitcoin layer-2s and more.",
   "uncategorized": "Free flow posts from CryptocurrencyScripts: Snack Talk market chats, yearly reviews, annual reports and personal takes on the crypto market.",
   "official-announcements": "Official announcements from CryptocurrencyScripts, including our annual reports and updates to our Medium publication.",
