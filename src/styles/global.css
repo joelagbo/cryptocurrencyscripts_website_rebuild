@@ -105,7 +105,6 @@ p {
 
 #about,
 #service,
-#clients,
 #main-content {
   scroll-margin-top: calc(var(--header) + 12px);
 }
